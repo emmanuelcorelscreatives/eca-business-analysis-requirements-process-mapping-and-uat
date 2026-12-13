@@ -1,0 +1,18 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 37: Challenge and review: Traceability and change control
+Resource: decision-record.txt
+Purpose: Restored decision record linking the correction to the card and its authority.
+
+DECISION RECORD: DR-12
+SOURCE: change-card.txt; card SC-12
+DATE RECORDED ON CARD: 2026-10-27
+AUTHORITY: Maya Chen, Service Operations Owner
+DECISION: Defer the proposed pre-dispatch supervisor approval.
+REASON: The proposed process changes dispatch order without aligned requirement and planned test references.
+ACTIVE BASELINE: baseline-v1.txt
+FAULTY DRAFT RETAINED: baseline-v2-draft.txt
+CORRECTED REVIEW CANDIDATE: baseline-v2.1-candidate.txt
+AFFECTED TRACE: O-02 | P-04 | R-07 | T-07
+FOLLOW-UP: Reconsider the proposal only after the process, requirement, and planned test have been reviewed together and the authorized decision is recorded.
+
+
+Verified course plan date: 2026-11-04

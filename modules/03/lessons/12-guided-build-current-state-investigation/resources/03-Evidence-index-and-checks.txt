@@ -1,0 +1,32 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 12: Guided build: Current-state investigation
+Resource: Evidence index and checks
+Purpose: Connect map actions and routes to specific record entries, preserve the procedure discrepancy and bound the measured observations.
+
+CURRENT-STATE EVIDENCE INDEX
+Map version: v1.0, 2026-11-04
+Sources: P1 revision 2; R-2040, R-2041 and R-2042. These are fictional practice records.
+
+Source-to-map index
+Submit request (A): R-2040-1, R-2041-1, R-2042-1. P1-1 describes the expected submission.
+Log request (B): R-2040-2, R-2041-2, R-2042-2.
+Manager-recorded route to owner (B to D): R-2040-1 and R-2040-2; R-2042-1 and R-2042-2. Updated request to owner (Q to D): R-2041-5 and R-2041-6.
+Incomplete route to owner (B to I): R-2041-1 and R-2041-2.
+Owner return (I to F): R-2041-3. Return to coordinator, question to requester and reply (F to H to Q): R-2041-3, R-2041-4, R-2041-5.
+Owner review and approval (E to G): R-2040-3, R-2041-7. Access-team work (G): R-2040-4, R-2041-8. Completion notification and closure (K): R-2040-5, R-2041-9.
+Owner rejection (E to J): R-2042-3. Rejection notification and closure (J): R-2042-4.
+
+Procedure discrepancy
+P1-2 says the coordinator returns an incomplete request to the requester before routing it. R-2041-2 records routing with a blank manager field; R-2041-3 records the owner returning that request to the coordinator. The observed route is on the map. P1-2 remains here as the contrasting instruction, not as evidence that an early return occurred in R-2041.
+
+Measured observations
+R-2040: submission 2026-09-21 09:00 (R-2040-1) to closure 2026-09-22 11:00 (R-2040-5) = 26 elapsed hours.
+R-2041: owner return 2026-09-22 12:00 (R-2041-3) to updated resend 2026-09-23 10:00 (R-2041-6) = 22 elapsed hours. Coordinator question 2026-09-22 13:00 (R-2041-4) to requester reply 2026-09-23 09:00 (R-2041-5) = 20 elapsed hours. Submission 2026-09-22 09:00 (R-2041-1) to closure 2026-09-24 12:00 (R-2041-9) = 51 elapsed hours.
+These are case-specific elapsed times. The records do not allocate all elapsed time to a cause or establish a rate across other requests.
+
+Route checks
+R-2040: A → B → D → E → G → K; approval ends in completed-access closure.
+R-2041: A → B → I → F → H → Q → D → E → G → K; the owner return and requester reply remain visible.
+R-2042: A → B → D → E → J; rejection ends without an access-team step.
+Check that each action cites its recorded entry, each cross-role arrow follows the recorded handoff, and each route ends at the recorded outcome.
+
+Verified course plan date: 2026-11-04

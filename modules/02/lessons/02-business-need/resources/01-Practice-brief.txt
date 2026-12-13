@@ -1,0 +1,7 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 2: Business need
+Resource: Practice brief.txt
+Purpose: Illustrative service-request brief used for the on-screen draft.
+
+The service team receives service requests by email. Some requests arrive without details needed to begin work. The team asks for the missing details. Requesters ask for progress updates while requests wait to be assigned. The business wants fewer avoidable exchanges and clearer progress information. A new request portal has been proposed.
+
+Verified course plan date: 2026-11-04

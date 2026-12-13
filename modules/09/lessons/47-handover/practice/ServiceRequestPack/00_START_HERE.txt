@@ -1,0 +1,13 @@
+Service-request analysis pack
+Reference version: v1.0
+Status: Training example snapshot; D-01 remains open. The version label does not indicate approval of the open decision.
+Pack custodian: Analyst
+Business decision owner: Service Owner
+
+Start here:
+1. Read 01_BASELINE\v1.0\Service_Request_Analysis.txt.
+2. Follow its evidence references to 02_EVIDENCE\E-01_Procedure_Excerpt.txt and 02_EVIDENCE\E-02_Request_Log_Excerpt.txt.
+3. Check 03_DECISIONS\D-01_Duplicate_Routing.txt for the open question.
+4. Read 04_CHANGE\Revision_Guide.txt before proposing an edit.
+5. Read 05_HANDOVER\Handover_Notes.txt for access, setup, and follow-up.
+Do not treat a draft as the reference version. Ask the pack custodian about file access and the Service Owner about the business decision.

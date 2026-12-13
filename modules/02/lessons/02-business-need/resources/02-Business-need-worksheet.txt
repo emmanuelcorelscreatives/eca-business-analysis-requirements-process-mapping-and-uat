@@ -1,0 +1,22 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 2: Business need
+Resource: Business need worksheet.txt
+Purpose: Reusable short drafting aid for the learner's supplied change.
+
+Problem:
+What is happening? What difficulty does the brief describe? Write only supported observations; do not guess a cause or a number.
+
+Desired outcome:
+What improvement is sought? Describe the improvement without naming a particular solution.
+
+In scope:
+What part of the work will this analysis examine? State a clear starting point and endpoint.
+
+Out of scope:
+What related work or decisions will this analysis not cover?
+
+Decision boundary:
+What can this analysis help people consider? What does this draft not approve?
+
+Final read: Does the problem avoid assumed causes? Could a different solution achieve the outcome? Do the scope boundaries meet at a clear endpoint?
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,4 @@
+Step	Proposed step	Role	Basis
+1	Create equipment ticket	Employee	S-01; S-02
+2	Manager decides	Service Manager	S-01
+3	Cancel after approval	Employee	S-03

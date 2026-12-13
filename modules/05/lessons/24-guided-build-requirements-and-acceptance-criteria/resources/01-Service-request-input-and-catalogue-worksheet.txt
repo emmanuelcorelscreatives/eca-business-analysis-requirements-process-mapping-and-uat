@@ -1,0 +1,36 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 24: Guided build: Requirements and acceptance criteria
+Resource: Service-request input and catalogue worksheet
+Purpose: Provides the practice input as a paste-ready block and a completed catalogue for checking each entered row.
+
+The text between columns in each block is tab-separated. Paste the INPUT block into cell A1 of a sheet named Input v1.0. Build the catalogue yourself; use the CATALOGUE block afterward to check your entries.
+
+INPUT
+Input version	1.0
+Scope	Service-request handling from submission to decision or cancellation
+Source	Future-state statement
+F1	The service keeps one record and one ID for a request from submission through final status.
+F2	On submission a coordinator receives the request; the coordinator assigns an approver and records assignment time.
+F3	The assigned approver decides; after escalation the Service lead decides. Both can approve or reject. A rejection includes a reason.
+F4	Without a decision 48 elapsed hours after assignment, the request goes to the Service lead once. It is not escalated after a final decision.
+F5	The requester can cancel their own request before a decision, including after escalation; cancellation removes any open decision task.
+F6	History records submission, assignment, decisions, escalation, and cancellation with request ID, event, actor, and timestamp.
+F7	Confirmation after successful submission includes the request ID.
+Priority decision D1	For this practice change, the Service owner and Operations lead classify F1–F6 as Must have and F7 as Desirable.
+Owner note	Service owner owns the outcome and history; Operations lead owns submission, assignment, and decisions; Service lead owns escalation; Requester representative owns cancellation and confirmation.
+Stage condition	Each future-state obligation has an ID, type, owner, source, rationale, supported priority, and measurable acceptance; F1–F7 are covered; input and catalogue versions are visible; field details for later elaboration are noted.
+
+CATALOGUE
+Catalogue version	0.1
+Based on input	Input v1.0
+Priority decision	D1
+ID	Type	Requirement	Owner	Source	Rationale	Priority	Acceptance measure	Elaborate later
+R-01	Business	Each service request remains identifiable by one request ID from submission through its final status.	Service owner	F1; D1	One identity lets the team follow a request across handoffs.	Must have	In submission, approval, rejection, and cancellation trials, each request shows the same ID at every recorded step; no trial produces a second ID.	Final-status wording and record fields
+R-02	Functional	On submission, the service creates one ID, sets Pending review, and makes the request available to the coordinator.	Operations lead	F1; F2; D1	A submitted request must enter the review workflow.	Must have	Submit one sample request; one ID appears, status is Pending review, and the coordinator queue lists that ID once.	Required submission fields
+R-03	Functional	When the coordinator assigns a Pending review request, the service records the approver and assignment time, then sets Pending decision.	Operations lead	F2; D1	The decision needs an accountable recipient and a known starting time.	Must have	Assign one Pending review request; the approver and assignment time are shown and status becomes Pending decision.	Approver lookup and timestamp format
+R-04	Functional	The assigned approver can approve or reject a Pending decision request; after escalation, the Service lead can decide it. Rejection requires a reason.	Operations lead	F3; D1	The process needs a recorded decision and an explanation for rejection.	Must have	Approval reaches Approved; rejection without a reason is blocked; rejection with a reason reaches Rejected and retains that reason. Use separate sample requests where needed.	Reason field and authorization detail
+R-05	Functional	When 48 elapsed hours pass after assignment with no decision, the service routes the request to the Service lead and sets Escalated once.	Service lead	F4; D1	An undecided request should reach someone who can act.	Must have	Using controlled assignment times, at 47 hours 59 minutes the request remains Pending decision; at 48 hours it is Escalated and appears once in the Service lead queue; an already decided request does not escalate.	Clock handling and routing values
+R-06	Functional	The requester may cancel their own request before a decision while it is Pending review, Pending decision, or Escalated; cancellation sets Canceled and removes any open decision task.	Requester representative	F5; D1	A withdrawn request should not remain awaiting action.	Must have	Cancel once from each eligible status; each request becomes Canceled with no open decision task. An attempt after Approved or Rejected leaves the final status unchanged.	Ownership check and task closure
+R-07	Quality	For 100% of submission, assignment, decision, escalation, and cancellation events, the history holds the request ID, event, actor, and timestamp.	Service owner	F6; D1	The team must be able to account for what happened to a request.	Must have	Perform one of each event, including approval and rejection on different requests; every generated history entry has all four items and matches its request; missing entries total zero.	Event schema and retention
+R-08	Functional	After successful submission, the requester receives a confirmation containing the same request ID.	Requester representative	F7; D1	The requester needs a usable reference to the submitted record.	Desirable	Submit a request; the confirmation ID matches the created record ID. An unsuccessful submission produces no success confirmation.	Confirmation channel
+
+Verified course plan date: 2026-11-04

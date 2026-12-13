@@ -1,0 +1,68 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 15: Alternative flows
+Resource: Alternative Flow Design Worksheet
+Purpose: Plan a rejection, escalation, or cancellation route before adding it to a process map.
+
+ALTERNATIVE FLOW DESIGN WORKSHEET
+
+Process name: ______________________________
+Alternative name: __________________________
+
+1. Branch point in the main flow
+Main-flow step or decision: ______________________________
+
+2. Trigger
+Observable event or condition: ___________________________
+Triggering role or source: _______________________________
+Connector label: ________________________________________
+
+3. Responsibility
+Role responsible for the first response: _________________
+Receiving role, if there is a handoff: ___________________
+
+4. Route
+Action 1: _______________________________________________
+Action 2: _______________________________________________
+Action 3: _______________________________________________
+
+5. Outcome
+Choose one: Final end state / Rejoin main flow
+Named end state or exact rejoin step: ____________________
+
+6. Route check
+[ ] The trigger is specific and observable.
+[ ] Every action is inside a named role lane.
+[ ] Every handoff has a visible receiving role.
+[ ] Every decision connector is labeled.
+[ ] The route reaches a named outcome or exact rejoin point.
+[ ] The route does not repeat work that is already complete.
+[ ] The route contains no loose connector or dead end.
+
+COMPLETED SERVICE-REQUEST EXAMPLE
+
+Rejection
+Branch point: Within service scope?
+Trigger: Request is outside service scope.
+Responsible role: Service Desk Agent.
+Actions: Reject request; send rejection reason.
+Outcome: Request rejected.
+Connector label: No — outside scope.
+
+Escalation
+Branch point: Assignment accepted?
+Trigger: Assigned fulfillment team declines ownership.
+Sending role: Service Desk Agent.
+Receiving role: Service Manager.
+Actions: Escalate ownership issue; select responsible team.
+Outcome: Owner assigned; rejoin immediately before fulfillment.
+Connector label: No — assignment declined.
+
+Cancellation
+Branch point: Cancellation received before work starts?
+Trigger: Requester withdraws the request before fulfillment starts.
+Initiating role: Requester.
+Responsible process role: Service Desk Agent.
+Actions: Cancel request; send cancellation confirmation.
+Outcome: Request cancelled.
+Connector label: Yes — cancellation received.
+
+Verified course plan date: 2026-11-04

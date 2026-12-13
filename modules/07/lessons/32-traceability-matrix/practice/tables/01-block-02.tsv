@@ -1,0 +1,6 @@
+Objective ID	Process step ID	Requirement ID	Planned test ID	Link reason
+O-01	P-01	R-01	T-01	Captures submitted request
+O-01	P-02	R-02	T-02	Rejects missing category
+O-02	P-03	R-03	T-03	Checks urgent routing
+O-01	P-04	R-04		Records outcome
+		R-05		Link needs review

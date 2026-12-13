@@ -1,0 +1,43 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 31: Challenge and review: Data rules and interfaces
+Resource: Service-request status rule review
+Purpose: Provides the original specification, negative fixture, proposed repair, and desk-check record used in the demonstration.
+
+Create a Google Sheets spreadsheet named Service Request Rule Review. Use tabs Rules, Fixture, Interface, and Review.
+
+RULES — original specification, retained unchanged
+Field: status
+Type: text
+Allowed values: New; Assigned; Resolved
+Update input: request_id; status
+Documented success response: confirmation
+Documented invalid-value response: none
+
+FIXTURE — constructed example, not an executed transaction
+request_id: SR-104
+channel: Web
+description: Printer offline
+Stored status before attempted update: Assigned
+Proposed status: Waiting
+
+REVIEW — original gap
+Waiting is outside the allowed values. The original specification does not state the invalid-value interface response or whether the stored request changes.
+
+RULES — proposed addition STATUS-01
+For an update to an existing service request, status must be exactly New, Assigned, or Resolved. If any other status is submitted, reject the entire update and leave the stored request unchanged.
+
+INTERFACE — proposed companion entries
+Allowed status: accept the update and return a confirmation.
+Unlisted status: reject the update.
+Error code: INVALID_STATUS
+Field: status
+Message: Status must be New, Assigned, or Resolved.
+Stored record after rejection: unchanged.
+
+REVIEW — correction rationale and desk check
+Rationale: The negative fixture exposed an unspecified invalid-value response and stored-record outcome. STATUS-01 and the interface entry define both.
+Method: specification desk check. Application execution: not performed.
+Negative attempt, starting status Assigned: propose Waiting. Expected decision: reject. Expected code: INVALID_STATUS. Expected field: status. Expected message: Status must be New, Assigned, or Resolved. Expected stored status: Assigned. Observed outcome: leave blank unless executed.
+Separate positive attempt, starting status Assigned: propose Resolved. Expected decision: accept. Expected response: confirmation. Expected stored status: Resolved. Observed outcome: leave blank unless executed.
+Review status: proposed wording for approval by the authorized rule owner.
+
+Verified course plan date: 2026-11-04

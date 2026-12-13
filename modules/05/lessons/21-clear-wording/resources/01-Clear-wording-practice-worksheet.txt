@@ -1,0 +1,25 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 21: Clear wording
+Resource: Clear wording practice worksheet
+Purpose: A reusable set of questions and the worked service-request rewrites from the demonstration.
+
+For each draft requirement, identify: (1) the trigger or condition; (2) the responsible person or system; (3) one observable outcome; (4) any necessary time limit, recipient, quantity, or set of records; and (5) any decision still needed from the business. Split independently observable outcomes into separate statements. Do not invent a missing decision.
+
+Draft: Requests should be processed quickly, and customers should be kept informed.
+Practice brief: A completed request has all required fields. When a requester selects Submit, the request portal saves the request with status Submitted and an assigned reference number within 5 seconds. It displays that reference number on a confirmation screen within 5 seconds of the same selection. Within 2 minutes after saving, it sends an email containing the reference number to the contact email recorded on the request.
+R1: When a requester selects Submit for a completed request, the request portal shall save the request with status Submitted and an assigned reference number within 5 seconds of the selection.
+R2: When a requester selects Submit for a completed request, the request portal shall display the saved request’s reference number on the confirmation screen within 5 seconds of the selection.
+R3: When the request portal saves a request with status Submitted, the portal shall send an email containing that request’s reference number to the contact email recorded on the request within 2 minutes of saving.
+
+Draft: Managers should be able to see requests easily.
+Practice brief: When a service manager opens the Submitted requests view, it shows the reference number, submission date, and status for every request with status Submitted.
+R4: When a service manager opens the Submitted requests view, the request portal shall show the reference number, submission date, and status for every request with status Submitted.
+
+Apply it to your own draft:
+Original statement:
+Agreed details:
+Questions requiring a decision:
+Rewritten statement 1:
+Rewritten statement 2, if there is a separate outcome:
+Final check: Can someone identify the condition, responsible subject, observable outcome, and any necessary boundary without guessing?
+
+Verified course plan date: 2026-11-04

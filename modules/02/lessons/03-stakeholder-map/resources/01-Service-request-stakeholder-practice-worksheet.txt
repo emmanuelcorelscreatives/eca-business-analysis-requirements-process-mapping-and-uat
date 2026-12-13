@@ -1,0 +1,18 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 3: Stakeholder map
+Resource: Service-request stakeholder practice worksheet
+Purpose: Provide the practice statements and a blank map for repeating the classification.
+
+Practice change: A service-request process is being updated.
+
+Party | Scenario statement
+Requesters | Submit requests and check their status after the change.
+Service agents | Enter requests, route work, and update status.
+Service operations manager | Monitors the queue, is accountable for the service process, and approves changes to its workflow.
+Compliance officer | Must approve proposed access and retention rules.
+Operations director | Approves the release budget and the decision to go live.
+IT support team | Must update support instructions for the changed service; does not approve service policy.
+Finance lead | Receives a monthly service report after the change.
+
+Make one row per party. Use these columns: Party | Basis in statement | User | Owner | Approver | Affected party | Decision authority. Enter Yes only where the statement supports the classification. Leave the other role cells blank. For each approver, name the decision they can approve; do not treat approval of one decision as approval of the entire change.
+
+Verified course plan date: 2026-11-04

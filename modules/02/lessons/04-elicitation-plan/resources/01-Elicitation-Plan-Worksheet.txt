@@ -1,0 +1,30 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 4: Elicitation plan
+Resource: Elicitation Plan Worksheet
+Purpose: Provides a reusable blank elicitation-plan structure and the completed service-request example demonstrated in the lesson.
+
+STAGE BRIEF
+Change	Replace emailed facilities service requests with a portal
+Requester	Employees
+Initial check	Service Desk
+Fulfilment	Facilities Operations
+Conditional involvement	Security for access-related requests
+Reported issue 1	Requests are delayed by missing details
+Reported issue 2	Routing is unclear
+
+BLANK TEMPLATE
+Activity ID	Information need	Source or participant	Method	Questions or documents	Why this method fits	Planned output	Sequence
+EP-01							
+EP-02							
+EP-03							
+EP-04							
+EP-05							
+
+COMPLETED EXAMPLE
+Activity ID	Information need	Source or participant	Method	Questions or documents	Why this method fits	Planned output	Sequence
+EP-01	Official intake fields and routing rules	Process owner and document repository	Document review	Service Request Form; Service Request Procedure; Routing Matrix	Approved records provide the formal wording, roles, and rules	Annotated source list and follow-up questions	1
+EP-02	Available measures for volume, age, and returned requests	Reporting owner and document repository	Document review	Monthly Service Report; Queue Export; Report Definition	Existing reports show what is recorded and how measures are defined	Measure inventory and data-owner questions	2
+EP-03	How incomplete or urgent requests are handled	Two Service Desk agents, separately	Interview	Walk me through a recent incomplete request. What happened next? Where was the decision recorded?	Individual depth reveals decision logic and different practices	Role-specific notes and examples	3
+EP-04	What requesters find unclear during submission	Four frequent requesters	Interview	Show me how you submit a request. Which instructions or fields slow you down? What do you do when unsure?	Each requester can describe their own experience without group influence	Requester needs and examples	4
+EP-05	Shared understanding of handoffs, rejection, and escalation	Service Desk lead; Facilities coordinator; Security representative; Process owner	Workshop	Place each role on the supplied draft flow. Mark each handoff. Identify rejection and escalation points. Name the decision owner.	The answer depends on several roles building a shared view	Marked-up flow and decision list	5
+
+Verified course plan date: 2026-11-04

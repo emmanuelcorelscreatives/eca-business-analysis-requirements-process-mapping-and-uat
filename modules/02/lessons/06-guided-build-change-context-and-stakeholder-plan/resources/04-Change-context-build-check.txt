@@ -1,0 +1,16 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 6: Guided build: Change context and stakeholder plan
+Resource: Change context build check
+Purpose: A short self-check for the two completed documents.
+
+[ ] The unchanged stage brief is identifiable as version 1.
+[ ] The change brief asks Lena Ortiz for one explicit investigation decision.
+[ ] The change brief separates reported concerns from established findings.
+[ ] The proposed outcome does not presume a particular solution.
+[ ] Investigation boundaries and exclusions are visible.
+[ ] Mateo Singh’s records-access decision is separate and precedes any record review.
+[ ] Both approval statuses are recorded as pending until decisions actually occur.
+[ ] Every investigation question has a proposed person, procedure, or permitted-record source in the engagement plan, or remains explicitly open.
+[ ] Each engagement entry states its purpose, method, timing, response or confirmation, and decision or advisory role.
+[ ] The two output documents identify the same source version and do not contradict each other.
+
+Verified course plan date: 2026-11-04

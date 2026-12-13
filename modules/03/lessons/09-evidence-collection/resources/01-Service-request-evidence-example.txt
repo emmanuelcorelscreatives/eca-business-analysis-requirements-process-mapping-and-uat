@@ -1,0 +1,44 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 9: Evidence collection
+Resource: Service request evidence example
+Purpose: Fictional procedure, event extract, and completed comparison log for reproducing the lesson in three spreadsheet tabs.
+
+Create three tabs named Procedure, Records, and Evidence log. Paste each tab-separated block into cell A1 of its named tab. The event times and references are invented teaching data.
+
+Procedure
+Procedure ref	Stated practice	Document version
+P1	Record each received request in the register.	Example procedure v2, 2026-10-02
+P2	If details are missing, the service desk asks the requester for them before sending the request for approval.	Example procedure v2, 2026-10-02
+P3	Send a complete request to the team lead for approval.	Example procedure v2, 2026-10-02
+P4	After approval, send the request to fulfillment.	Example procedure v2, 2026-10-02
+P5	Record a completion notice before closing the request.	Example procedure v2, 2026-10-02
+
+Records
+Request ID	Event time	Event	Actor	Record ref
+SR-104	2026-10-12 09:05	Received	Requester	R104-1
+SR-104	2026-10-12 09:07	Logged	Service desk	R104-2
+SR-104	2026-10-12 09:11	Complete details checked	Service desk	R104-3
+SR-104	2026-10-12 09:15	Sent to team lead for approval	Service desk	R104-4
+SR-104	2026-10-12 09:30	Approved	Team lead	R104-5
+SR-104	2026-10-12 09:34	Sent to fulfillment	Service desk	R104-6
+SR-104	2026-10-12 10:20	Completion notice recorded	Fulfillment	R104-7
+SR-104	2026-10-12 10:25	Closed	Service desk	R104-8
+SR-105	2026-10-13 11:00	Received	Requester	R105-1
+SR-105	2026-10-13 11:03	Logged	Service desk	R105-2
+SR-105	2026-10-13 11:10	Missing delivery address noted	Service desk	R105-3
+SR-105	2026-10-13 11:14	Sent to team lead for approval	Service desk	R105-4
+SR-105	2026-10-13 11:19	Address requested from requester	Service desk	R105-5
+SR-105	2026-10-13 11:40	Address supplied	Requester	R105-6
+SR-105	2026-10-13 11:52	Approved	Team lead	R105-7
+SR-105	2026-10-13 11:57	Sent to fulfillment	Service desk	R105-8
+SR-105	2026-10-13 12:30	Completed	Fulfillment	R105-9
+SR-105	2026-10-13 12:35	Closed	Service desk	R105-10
+
+Evidence log
+Finding ID	Procedure ref	Request ID	Record refs	Comparison	Evidence note	Follow-up question
+EV-01	P1	SR-104; SR-105	R104-1; R104-2; R105-1; R105-2	Agreement	Both supplied requests have a logged event after their received event.	
+EV-02	P2	SR-105	R105-3; R105-4; R105-5; R105-6	Sequence discrepancy	A missing address was noted; the request was sent to the team lead before the recorded address request and reply.	What information accompanied the request when it was sent to the team lead?
+EV-03	P3	SR-104	R104-3; R104-4; R104-5	Agreement	A complete-details check precedes sending SR-104 to the team lead and the recorded approval.	
+EV-04	P4	SR-104	R104-5; R104-6	Agreement	Recorded approval precedes the transfer to fulfillment for SR-104.	
+EV-05	P5	SR-105	R105-9; R105-10	Not established	The supplied extract shows Completed followed by Closed, with no separate completion-notice event between them.	Where would a completion notice for SR-105 be recorded?
+
+Verified course plan date: 2026-11-04

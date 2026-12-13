@@ -1,0 +1,3 @@
+Case	Expected	Observed	Outcome
+EV-01	Requests are handled quickly.	SR-1042 submitted 09:00; acknowledged 09:12.	Cannot determine
+EV-02	Requests are handled quickly.	SR-1043 submitted 09:00; acknowledged 09:28.	Cannot determine

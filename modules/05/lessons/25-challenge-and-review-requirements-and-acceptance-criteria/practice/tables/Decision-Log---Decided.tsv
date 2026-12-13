@@ -1,0 +1,2 @@
+Decision ID	Requirement ID	Decision Questions	Status	Decision Maker	Decision Date	Decision
+D-025	REQ-017	Which role owns REQ-017 and approves changes to it? For which requests, which event marks success, what threshold applies, and over what reporting period?	Decided	Head of Service Operations	2026-10-29	Service Operations Manager owns REQ-017. For each calendar month, at least 90% of Priority 1 service requests submitted during support hours must be acknowledged by the Service Desk within 15 minutes of submission.

@@ -1,0 +1,25 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 31: Challenge and review: Data rules and interfaces
+Resource: Independent priority-rule challenge
+Purpose: Lets the student independently repair an analogous data and interface specification and check whether it supports valid and invalid records.
+
+CASE FACTS
+Existing request ID: SR-205.
+Stored priority before an attempted update: Normal.
+Priority type: text.
+Listed allowed values: Low; Normal; High.
+Update input: request_id and priority.
+Documented successful response: confirmation.
+No invalid-priority response or stored-record outcome is specified.
+Constructed negative fixture: request_id SR-205; proposed priority Urgent.
+
+YOUR SPECIFICATION
+1. Retain the original wording above.
+2. Write a proposed priority rule that states the exact accepted values, how an unlisted value affects the entire update, and what remains stored after rejection.
+3. Write the invalid-priority interface response: decision, error code, affected field, helpful message, and stored-record outcome. Mark proposed choices as proposed rather than observed behavior.
+4. Choose one allowed priority and write a separate positive attempt starting from Normal, with its expected response and stored priority.
+5. Record why Urgent exposed a gap. Add two verification rows, one negative and one positive. Separate expected outcomes from observed outcomes; leave observations empty unless an application has actually been run.
+
+SELF-CHECK
+Could another person construct both proposed attempts from the stated request ID and priority values? Can they decide whether each attempt is accepted or rejected? Can they name the expected response and the stored priority after each attempt? Is the original gap still visible, and is the fixture identified as constructed rather than live evidence? If any answer is no, revise the rule or interface entry.
+
+Verified course plan date: 2026-11-04

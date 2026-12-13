@@ -1,0 +1,15 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 14: Process notation
+Resource: Service-request notation practice
+Purpose: Practice assigning shapes and roles, then reading the main path back.
+
+Practice example: A requester submits a service request. The service desk logs it and checks its required details. If the details are complete, the desk sends the request to the service owner. The owner reviews the request and records the review outcome.
+
+Draw three lanes: Requester; Service Desk; Service Owner.
+
+Use this convention throughout: circle = start or end of the pictured flow; rectangle = activity; diamond = route-changing question; solid arrow = reading direction. Put each activity wholly inside the lane of the role performing it.
+
+Main-path labels, in order: Request needed; Submit request; Log request; Check required details; Details complete?; Send for review; Review request; Record review outcome; Review outcome recorded. Label the outgoing main-path arrow from Details complete? as Yes.
+
+Check your map: Can you follow every arrow from the first circle to the last? Is checking details a rectangle and the completeness question a diamond? Can you name the responsible role from the lane of every activity? Does the path stop at Review outcome recorded without implying that the whole service request is fulfilled? This exercise depicts the complete-details path only.
+
+Verified course plan date: 2026-11-04

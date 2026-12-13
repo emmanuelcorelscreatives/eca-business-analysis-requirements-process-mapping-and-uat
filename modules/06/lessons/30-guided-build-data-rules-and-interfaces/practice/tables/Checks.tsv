@@ -1,0 +1,3 @@
+Check	Spec version	employeeCode	site	item	reason	quantity	Derived expected response	Observed result	Condition comparison
+V-01	v1.0	E1042	North	Desk lamp	Broken	2	All checks pass. Save one record; status Submitted; generate a nonempty requestId unique among saved requests; return requestId and Submitted to employee; no errors.		Spec describes valid-input outcome: submitted record and identifier. Application execution not recorded.
+I-01	v1.0	E1042	North	Desk lamp	Unsafe	2	BR-06 fails. Return field quantity; code UNSAFE_QUANTITY; message Unsafe requests must have quantity 1. Save no record; return no requestId.		Spec describes invalid-input outcome: field error and no record. Application execution not recorded.

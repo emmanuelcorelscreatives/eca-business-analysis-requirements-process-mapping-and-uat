@@ -1,0 +1,48 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 39: Test cases
+Resource: Service-request UAT case worksheet
+Purpose: A reusable case layout and complete practice cases matching the demonstration.
+
+PRACTICE BASIS
+SR-01: A requester can submit a request with Category Access or Equipment and Summary of 10–100 characters. Submission creates exactly one request with a unique request ID and status Submitted; confirmation shows the ID and status.
+SR-02: If Category is blank or Summary is outside 10–100 characters, submission shows an error at the relevant field, preserves entered values, and creates no request.
+SR-03: Before approval, a requester can cancel their own Submitted request with a cancellation reason of 5–100 characters. The reason is saved, status becomes Cancelled, and the request is removed from Pending approval.
+SR-04: A requester attempting to cancel an Approved request sees 'Only submitted requests can be cancelled'. Status remains Approved and no cancellation reason is saved.
+
+REUSABLE CASE FIELDS
+Case ID | Requirement reference | Purpose | Starting state and role | Exact test data | Numbered action and expected-result pairs | Record ID or other generated value to capture | Cleanup
+
+TC-01 — SR-01 — Valid submission
+Starting state: Sign in as Requester A; open a fresh request form.
+Data: Category = Access; Summary = Request access to inventory dashboard.
+1. Open New request. Expect an empty form with Category and Summary available.
+2. Select Access and enter Request access to inventory dashboard. Expect both values to appear in their fields.
+3. Select Submit. Expect confirmation with status Submitted and a newly assigned request ID. Record the ID for this run.
+4. Open the request using that ID. Expect exactly one new record owned by Requester A with the entered Category and Summary and status Submitted.
+Cleanup: Record the generated ID and follow the agreed test-record cleanup procedure.
+
+TC-02 — SR-02 — Summary below minimum
+Starting state: Sign in as Requester A; open a fresh request form.
+Data: Category = Access; Summary = Help.
+1. Open New request. Expect the request form.
+2. Select Access and enter Help. Expect both entries to appear.
+3. Select Submit. Expect an error attached to Summary; expect Access and Help to remain entered and no success confirmation.
+4. Check the requester's request list. Expect no new request from this attempt.
+Cleanup: No created record is expected.
+
+TC-03 — SR-03 — Cancel before approval
+Starting state: As Requester A, use TC-01's valid submission steps with a fresh form to create a separate request. Record this run's ID. Confirm the request is owned by Requester A, is Submitted, and has not been approved. This setup does not depend on an earlier execution of TC-01.
+Data: Cancellation reason = No longer needed.
+1. Open the recorded request as Requester A. Expect its ID and status Submitted.
+2. Select Cancel, enter No longer needed, and confirm. Expect status Cancelled and the reason saved on that request.
+3. Sign in as an approver and search for the recorded ID in Pending approval. Expect the request to be absent.
+Cleanup: Record the ID and follow the agreed test-record cleanup procedure.
+
+TC-04 — SR-04 — Cancellation blocked after approval
+Starting state: Use the known test fixture APPROVED-01, owned by Requester A, with status Approved and no cancellation reason.
+Data: Request ID = APPROVED-01.
+1. Sign in as Requester A and open APPROVED-01. Expect its status to be Approved.
+2. Select Cancel. Expect the message 'Only submitted requests can be cancelled'.
+3. Reopen or inspect APPROVED-01. Expect status Approved and no cancellation reason saved.
+Cleanup: Leave the fixture in its Approved starting state.
+
+Verified course plan date: 2026-11-04

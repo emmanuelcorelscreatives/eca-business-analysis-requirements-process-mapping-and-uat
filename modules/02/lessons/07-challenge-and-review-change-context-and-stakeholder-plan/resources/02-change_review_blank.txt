@@ -1,0 +1,32 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 7: Challenge and review: Change context and stakeholder plan
+Resource: change_review_blank.txt
+Purpose: Working structure for the learner's own corrected brief, engagement plan, and verification record.
+
+Change brief
+Problem:
+Desired outcome:
+In scope:
+Out of scope:
+Decision purpose:
+Approver for this brief:
+Approval status:
+
+Stakeholder engagement plan
+Jordan Lee, operations lead:
+Maya Patel, business sponsor:
+Sequence:
+
+Verification record
+Expected:
+Observed:
+Gap:
+Question to Maya and Jordan:
+Clarification status:
+Evidence:
+Result:
+Correction rationale:
+Check:
+
+Before reading the simulated replies, fill Expected, Observed, Gap, Question, and Clarification status. After reading both replies, finish the brief, plan, and record. If no replies are available, keep the gap open and do not claim an approval.
+
+Verified course plan date: 2026-11-04

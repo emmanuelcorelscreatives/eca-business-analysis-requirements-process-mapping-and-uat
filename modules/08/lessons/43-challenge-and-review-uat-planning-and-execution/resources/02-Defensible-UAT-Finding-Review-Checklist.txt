@@ -1,0 +1,42 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 43: Challenge and review: UAT planning and execution
+Resource: Defensible UAT Finding Review Checklist
+Purpose: Support a quick quality check before a UAT issue or acceptance result is submitted for review.
+
+DEFENSIBLE UAT FINDING REVIEW CHECKLIST
+
+EVIDENCE
+[ ] The original report has been retained.
+[ ] The UAT case identifier is recorded.
+[ ] The fixed test data or fixture is identified.
+[ ] The environment and relevant configuration are recorded.
+[ ] The actual response is copied exactly from the observed result.
+[ ] The request, transaction, screenshot, log, or other evidence has a usable reference.
+
+REQUIREMENT LINK
+[ ] The requirement identifier points to an agreed baseline.
+[ ] The requirement was approved before it was used as the acceptance basis.
+[ ] The requirement conditions match the executed fixture.
+[ ] The requirement states an observable expected result.
+[ ] The acceptance criterion is linked when it provides the measurable boundary.
+[ ] The issue links to both the executed case and the agreed requirement where both references exist.
+
+CLASSIFICATION
+[ ] A defect is recorded only when the actual result conflicts with an agreed requirement.
+[ ] An unresolved specification question is recorded when the requirement cannot determine the expected behavior.
+[ ] The rationale compares expected and actual behavior.
+[ ] The rationale does not present an unverified technical cause as fact.
+
+INDEPENDENT EXECUTION
+[ ] A different UAT participant has been assigned the controlled case.
+[ ] The assignment identifies the same environment, configuration, and fixture.
+[ ] The independent result and evidence remain blank until execution occurs.
+[ ] A reproduced failure references the existing issue when it is materially the same finding.
+[ ] A materially different failure receives its own issue record.
+
+COMPLETION GATE
+[ ] Every completed defect has an agreed requirement link.
+[ ] Every completed acceptance result has an agreed requirement link.
+[ ] No pending assignment is presented as completed evidence.
+[ ] A reviewer can reproduce the response, find the expectation, and understand the classification without relying on verbal explanation.
+
+Verified course plan date: 2026-11-04

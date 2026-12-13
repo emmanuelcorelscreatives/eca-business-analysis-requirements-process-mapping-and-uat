@@ -1,0 +1,51 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 34: Change impact
+Resource: Service-request change impact worksheet
+Purpose: Supplies the fictional agreed baseline, proposed change, and completed example impact rows so you can reproduce the demonstration or assess a different proposed change.
+
+FICTIONAL SERVICE-REQUEST EXAMPLE
+
+BASELINE TAB
+A1: CR-07
+B1: Let requesters mark a request urgent so the service desk can skip team lead approval and schedule it immediately.
+
+ID | Agreed item
+P-10 | Requester submits a service request.
+P-20 | Service desk validates the request.
+P-30 | Service desk sends a validated request to the team lead.
+P-40 | Team lead approves or rejects the request.
+P-50 | Service desk schedules approved work and communicates the outcome.
+R-01 | Every validated request goes to the team lead for an approval decision.
+R-02 | Scheduling requires recorded team-lead approval, including approver and decision time.
+D-01 | Allowed statuses: Submitted, Validated, Awaiting approval, Approved, Rejected, Scheduled.
+D-02 | Approval decision, approval actor, and approval time are required before scheduling.
+T-01 | An ordinary approved request can be scheduled.
+T-02 | A request without approval cannot be scheduled.
+T-03 | A rejected request cannot be scheduled.
+
+IMPACT TAB
+Area | Linked ID | Effect if adopted | Work to assess | Status
+Process | P-20 | Urgent eligibility rule needed | Ask service owner who can authorize urgency | Open question
+Process | P-30 | Eligible urgent request might bypass team-lead handoff | Define route condition | Conditional
+Process | P-40 | Eligible urgent request might bypass team-lead decision | Decide alternate authorization | Conditional
+Process | P-50 | Scheduling would need a different gate | Specify and check urgent scheduling gate | Conditional
+Requirement | R-01 | Every-request routing rule would need an exception | Specify which requests take each route | Conditional
+Requirement | R-02 | Team-lead approval gate would need an exception | Decide urgent scheduling authority and proof | Open question
+Data | D-01 | Possible new urgent authorization status | Define status and allowed transitions if chosen | Conditional on chosen route
+Data | D-02 | Possible urgent authorization actor, time, and reason | Define required fields and when required | Conditional on chosen route
+Test | T-01 | Retest ordinary approved route | Confirm normal scheduling still works | Proposed retest
+Test | T-02 | Keep non-urgent block; define exception | Check non-urgent and proposed urgent outcomes | Open question
+Test | T-03 | Retest rejected route | Confirm rejection still prevents scheduling | Proposed retest
+Test | T-04 | Proposed: eligible urgent authorization | Define expected result after authority decision | Proposed; expected result pending decision
+Test | T-05 | Proposed: unconfirmed urgency blocked | Define expected result after eligibility decision | Proposed; expected result pending decision
+
+OPTION COMPARISON
+A | Urgent lead queue; lead approval stays | Priority rule and test; no approval bypass.
+B | Controlled urgent exception, if authorized | New scheduling gate, records, and tests.
+
+DECISION TO REQUEST
+Decision needed: Urgent route and scheduling authority.
+Decision owner in this example: Service owner.
+Questions to resolve: What qualifies as urgent? Who may confirm it? Can scheduling precede confirmation? What evidence must be retained?
+Decision state: Pending. Neither option changes the agreed baseline until a decision is made.
+
+Verified course plan date: 2026-11-04

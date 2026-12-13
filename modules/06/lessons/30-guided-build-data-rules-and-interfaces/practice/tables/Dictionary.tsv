@@ -1,0 +1,8 @@
+Field	Meaning	Type	Allowed value	Source	Required
+employeeCode	Code of the signed-in employee making the request	Text	Capital E followed by exactly four digits; must match signed-in profile	Signed-in profile	Yes; service-supplied
+site	Site receiving the replacement	Text	North or South	Request form	Yes
+item	Item to replace	Text	Desk lamp or Monitor stand	Request form	Yes
+reason	Why replacement is requested	Text	Broken or Unsafe	Request form	Yes
+quantity	Number of replacement items requested	Whole number	1 or 2	Request form	Yes
+requestId	Identifier of the saved request	Text	Nonempty and unique among saved requests	System output after successful submission	Output only
+status	State of a newly saved request	Text	Submitted	System output after successful submission	Output only

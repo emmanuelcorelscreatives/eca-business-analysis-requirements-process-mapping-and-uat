@@ -1,0 +1,6 @@
+ID	Date	Record	Decision or observation	Authority
+S-01	2026-10-14	Approved change brief	One service request covers one equipment item; an employee submits it; the Service Manager decides; work ends at the decision; no post-decision cancellation is in scope.	Service Manager
+S-02	2026-10-16	Terminology decision	Use service request for the proposed process; equipment ticket is a retired proposed-process label; current mailbox records call the item a ticket.	Service Manager
+S-03	2026-10-18	Reviewed cancellation rule	Cancellation is permitted only when status is Submitted; it sets status to Cancelled; Approved and Rejected requests cannot be cancelled.	Service Manager
+S-04	2026-10-20	Practice UAT observation	For T-04, starting status Approved: cancellation blocked; status remained Approved.	Practice tester
+S-05	2026-10-12	Sample current records	Mailbox entry says Ticket logged in mailbox; accompanying procedure describes manager decision.	Current-state evidence

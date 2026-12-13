@@ -1,0 +1,41 @@
+SERVICE-REQUEST UAT REPORT — EXERCISE
+Baseline: Approved exercise baseline v1.0
+Test environment: Local browser simulation; Google Chrome; request-simulator.html; build sim-1.0
+Application evidence: Simulated only; not live deployment evidence.
+Execution date: [enter date of your run]
+Tester: [enter name]
+
+AGREED REQUIREMENTS AND EXPECTED OUTCOMES
+RQ-01: A normal Access request with a nonblank business reason is accepted and queued. Expected status: Accepted. Expected message: Request queued for processing.
+RQ-02: A request with a blank business reason is rejected. Expected status: Rejected. Expected message: Business reason is required.
+RQ-03: An urgent request without manager approval is rejected. Expected status: Rejected. Expected message: Manager approval is required for urgent requests.
+
+PREPARED CASES — USE RESET CASE BETWEEN RUNS
+C01 | RQ-01 | Request type: Access | Business reason: New starter needs account | Priority: Normal | Manager approval: No | Expected: Accepted; Request queued for processing.
+C02 | RQ-02 | Request type: Access | Business reason: [blank] | Priority: Normal | Manager approval: No | Expected: Rejected; Business reason is required.
+C03 | RQ-03 | Request type: Access | Business reason: Restore access for shift lead | Priority: Urgent | Manager approval: No | Expected: Rejected; Manager approval is required for urgent requests.
+
+EXECUTION RESULTS — COMPLETE FROM YOUR OWN RUN
+C01 | Requirement: RQ-01 | Expected: Accepted; Request queued for processing. | Observed: [status and exact message] | Result: [Pass/Fail/Blocked] | Evidence: [path] | Issue: [ID or none]
+C02 | Requirement: RQ-02 | Expected: Rejected; Business reason is required. | Observed: [status and exact message] | Result: [Pass/Fail/Blocked] | Evidence: [path] | Issue: [ID or none]
+C03 | Requirement: RQ-03 | Expected: Rejected; Manager approval is required for urgent requests. | Observed: [status and exact message] | Result: [Pass/Fail/Blocked] | Evidence: [path] | Issue: [ID or none]
+
+ISSUE RECORD — COMPLETE IF A DIFFERENCE IS OBSERVED
+Issue ID: [ID]
+Status: [Open/Resolved]
+Case ID: [ID]
+Agreed requirement ID: [ID]
+Environment and build: [browser; file; build]
+Inputs: [request type; business reason; priority; manager approval]
+Expected status and message: [from baseline]
+Observed status and message: [from snapshot]
+Evidence: [saved file path]
+Business impact: [specific consequence in this simulated workflow]
+Follow-up owner: [responsible team or role]
+
+RESULTS SUMMARY — COMPLETE AFTER EXECUTION
+Executed: [count] | Passed: [count] | Failed: [count] | Blocked: [count]
+Open issues and linked requirements: [IDs]
+Acceptance condition: Resolve any urgent-approval discrepancy; rerun its linked case on an identified build; retain evidence; obtain operations owner review before marking that condition met.
+Evidence check: [confirm each report path opens and shows the stated build, inputs, status, and message]
+Configuration retained: request-simulator.html; baseline and fixtures in this file; execution date and browser recorded above.

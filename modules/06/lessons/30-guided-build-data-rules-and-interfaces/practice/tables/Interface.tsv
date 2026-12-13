@@ -1,0 +1,5 @@
+Step	Input	Success output	Failure response	Audience
+Submit request	Form: site; item; reason; quantity. Signed-in profile: employeeCode. Validate the combined input using BR-01 through BR-07 before saving.	One saved record containing employeeCode; site; item; reason; quantity; generated requestId; status Submitted. Response contains requestId and Submitted.	For each applicable error: field; code; message. No requestId and no saved record. Form displays errors beside affected fields.	Signed-in employee submitting the request
+Employee confirmation	Successful submit response: requestId; status	Display requestId and Submitted to the submitting employee.	No confirmation after validation failure; display field errors instead.	Submitting employee
+Service desk view	Saved request	Display requestId; employeeCode; site; item; reason; quantity; status.	No rejected submission appears as a saved request.	Service desk
+Stock queue	Saved request	Display requestId; site; item; quantity; status. Do not include employeeCode or reason.	No rejected submission appears in the queue.	Stock coordinator

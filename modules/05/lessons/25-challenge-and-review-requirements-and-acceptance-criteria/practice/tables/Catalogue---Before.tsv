@@ -1,0 +1,4 @@
+Requirement ID	Priority	Requirement	Owner	Rationale	Acceptance Criteria	Status	Source	Review Notes
+REQ-015	Must	The portal shall record a service-request category selected from the approved category list.	Digital Service Owner	Support consistent routing and reporting.	100% of submitted requests contain one category from the approved category list.	Ready for review	W-02	Reviewed against approved category list.
+REQ-016	Should	The portal shall send the requester a submission confirmation.	Digital Service Owner	Give requesters evidence that submission succeeded.	For at least 98% of successful submissions, a confirmation is sent within 2 minutes.	Ready for review	W-03	Timing target confirmed.
+REQ-017	Must	The service desk shall handle Priority 1 requests fast.	Operations / Product?	Reduce customer waiting and prevent missed urgent requests.	Requests are handled quickly.	Draft	W-04	

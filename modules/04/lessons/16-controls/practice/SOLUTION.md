@@ -1,0 +1,7 @@
+# Worked review — controls
+
+Record received request (ID, requested folder, requester, timestamp) → folder owner reviews → record owner decision linked to that same request and folder (outcome, owner, timestamp; rejection reason if applicable). Rejection → record rejection and notify → stop without grant. A revised folder → fresh owner review, not directly to grant. Approval → check cancelled before grant? Yes → record cancellation and stop; No → service desk grants → record grant (same ID, performer, time). Cancellation while awaiting review also stops without grant.
+
+The approval gate prevents proceeding without the required decision; placing it after grant is too late. Linked decision and immediate grant records support traceability, not authentication by themselves. Weekly Operations review reads history, compares each grant to the linked prior approval, and investigates exceptions. It never rejoins or authorizes the grant path. Missing links remain findings; do not manufacture approval records to close them.
+
+Expected route checks: approved + not cancelled reaches grant and grant record; rejected never reaches grant; approved + cancelled before grant reaches cancellation record and stop. The weekly check may expose a violation after access has already been given and therefore cannot replace prevention. Textual route checking is not a rendered-diagram usability test or evidence of real access controls.

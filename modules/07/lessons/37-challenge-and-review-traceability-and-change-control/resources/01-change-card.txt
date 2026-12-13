@@ -1,0 +1,16 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 37: Challenge and review: Traceability and change control
+Resource: change-card.txt
+Purpose: Exercise change request and recorded authority decision.
+
+CARD: SC-12
+Area: Urgent service-request dispatch
+Proposal: Require supervisor approval before dispatching an urgent request.
+Affected process step: P-04
+Decision date: 2026-10-27
+Decision authority: Maya Chen, Service Operations Owner
+Decision: Defer the proposal until the requirement and planned test are reviewed together.
+Interim direction: Keep the existing urgent-request process in force. Do not introduce pre-dispatch approval into the active baseline.
+Reason: The proposal changes dispatch order; its requirement and test references have not been aligned.
+
+
+Verified course plan date: 2026-11-04

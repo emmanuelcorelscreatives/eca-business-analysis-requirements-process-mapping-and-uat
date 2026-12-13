@@ -1,0 +1,22 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 26: Data dictionary
+Resource: Service-request data dictionary worksheet
+Purpose: A copyable version of the practice definitions and a blank structure for another record.
+
+PRACTICE DICTIONARY
+Field name | Meaning | Type | Format | Allowed values | Empty allowed
+request_id | Identifier for one service-request record | Text | SR- followed by six digits | Any value matching the format | No
+submitted_on | Calendar date the request was submitted | Date | YYYY-MM-DD | Any valid calendar date | No
+requester_id | Identifier for the person who submitted the request | Text | U- followed by five digits | Any value matching the format | No
+request_type | Category of service the requester asks for | Text | One listed label | Access; Equipment; Facilities | No
+summary | Short description of what the requester needs | Text | 1 to 200 characters | Any plain-text request summary within the length | No
+urgency | Urgency label recorded for the request | Text | One listed label | Low; Normal; High | No
+status | Recorded processing stage of the request | Text | One listed label | Submitted; In review; Fulfilled; Cancelled | No
+assigned_team | Team currently recorded as responsible for handling the request | Text | One listed label | Service Desk; IT Support; Facilities | Yes
+
+Status-label meanings: Submitted = the request has been recorded. In review = the request is being assessed. Fulfilled = the requested work is complete. Cancelled = the request has been withdrawn.
+
+BLANK ROW TO REUSE
+Field name | Meaning | Type | Format | Allowed values | Empty allowed
+__________ | __________ | __________ | __________ | __________ | __________
+
+Verified course plan date: 2026-11-04

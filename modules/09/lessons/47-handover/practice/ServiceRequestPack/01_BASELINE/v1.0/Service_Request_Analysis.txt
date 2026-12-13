@@ -1,0 +1,9 @@
+Example snapshot: v1.0
+Purpose: Describe the shareable training example of a service-request analysis.
+Business outcome: Route requests with a recorded location without repeating the intake check.
+Illustrative flow: Request submitted -> location checked -> missing location returned to requester; present location routed to service desk.
+R-01: At intake, a request without a location is returned to the requester with the message 'Location required'.
+Evidence references: E-01 describes the example location check; E-02 illustrates a returned request.
+Planned test reference: T-01 would check the missing-location response. No test result is asserted in this pack.
+Open decision: D-01 concerns duplicate-request escalation ownership. No duplicate-escalation rule is included in this snapshot.
+Status note: This is a training example reference copy, not a statement that the open decision has been approved.

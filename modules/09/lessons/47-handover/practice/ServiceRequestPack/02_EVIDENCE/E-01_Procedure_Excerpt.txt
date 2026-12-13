@@ -1,0 +1,4 @@
+E-01 | Fictional training procedure excerpt
+Context: Example intake procedure supplied for this exercise.
+Excerpt: Check whether the request contains a location before routing it. If the location is absent, return the request to the requester.
+Use: Supports the location-check path described in the example analysis.

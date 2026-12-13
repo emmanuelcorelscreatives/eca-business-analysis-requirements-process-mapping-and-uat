@@ -1,0 +1,4 @@
+Evidence ID	Authorized Source	Supplied Decision
+E-201	Digital Governance Decision	The Digital Service Owner owns REQ-201. For at least 95% of successful submissions, the submission reference must be displayed within 5 seconds after the portal accepts the request.
+E-202	Service Operations Decision	The Service Operations Manager owns REQ-202. For 100% of submission attempts with no email address or telephone number, the portal must display the message "Enter an email address or telephone number" and must not create a request record. The rule prevents records that the Service Desk cannot follow up.
+E-203	Product Review Decision	The existing owner and acceptance criterion are approved. The rationale is "Give requesters evidence that their cancellation was completed."

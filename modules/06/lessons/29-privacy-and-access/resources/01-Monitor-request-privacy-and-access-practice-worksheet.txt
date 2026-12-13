@@ -1,0 +1,43 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 29: Privacy and access
+Resource: Monitor request privacy and access practice worksheet
+Purpose: Provides the illustrative case notes, completed collection decisions, field-level read scopes, and questions to confirm.
+
+CASE NOTES — PRACTICE CASE
+Purpose: Log faulty office monitors, arrange replacements, notify requesters, and track the service queue. No home delivery is involved. Updates use work email.
+Requester: May read their own request ID, work email, monitor asset tag, fault summary, and status.
+Assigned service agent: May read all six retained fields on requests assigned to them.
+Queue lead: May read request ID, status, and assigned agent across the queue; no other individual-record fields.
+Reporting analyst: Receives totals by status, not individual request records.
+
+PRIVACY DECISIONS
+Field | Collection decision | Purpose | Entry instruction
+Work email | Keep; requester enters | Send updates |
+Monitor asset tag | Keep; requester enters | Identify faulty monitor |
+Fault summary | Keep; requester enters briefly | Describe monitor fault | Describe the monitor fault only
+Request ID | Keep; system generates | Find and track request |
+Status | Keep; service updates | Show progress |
+Assigned agent | Keep; service assigns | Route work |
+Home address | Do not collect | No home delivery |
+Personal phone | Do not collect | Work email is contact route |
+Medical details | Do not collect | Not needed for monitor replacement |
+
+READ ACCESS TO INDIVIDUAL RECORDS
+Field | Requester | Assigned service agent | Queue lead | Reporting analyst
+Request ID | Own | Assigned | All | No record
+Work email | Own | Assigned | No read | No record
+Monitor asset tag | Own | Assigned | No read | No record
+Fault summary | Own | Assigned | No read | No record
+Status | Own | Assigned | All | No record
+Assigned agent | No read | Assigned | All | No record
+Reporting analyst output: Totals by status only.
+Own = the requester's own request. Assigned = requests assigned to that agent. All = all requests in the queue, for the specified field only. No read = no permission to read that field under the stated case rule. No record = no access to individual request records.
+
+OPEN DECISIONS
+Question | Confirm with | Present specification
+Can unassigned agents read requests? | Policy owner | Not granted pending confirmation
+How are unrelated personal details in fault summary handled? | Policy owner | Handling to confirm
+
+REUSE CHECK
+For each retained field, name its service purpose and how it enters the record. Exclude fields that do not serve the stated purpose. For each reading permission, name the role, field, and record scope. Keep aggregate reporting separate from individual-record access. Mark unsupported permissions as questions rather than approvals.
+
+Verified course plan date: 2026-11-04

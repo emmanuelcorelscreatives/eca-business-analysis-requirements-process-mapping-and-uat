@@ -1,0 +1,17 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 10: Pain points
+Resource: Service-request practice records
+Purpose: Reproduce the six-request exercise and check each observed interval, return, and approval event.
+
+Practice sample: 2026-10-06; six completed requests
+Procedure: approval must be recorded before closure.
+
+SR-101 | received 09:00 | queued 09:05 | claimed 10:10 | approval recorded 10:50 | closed 11:05
+SR-102 | received 09:10 | queued 09:15 | claimed 11:15 | approval recorded 11:50 | closed 12:05
+SR-103 | received 09:20 | queued 09:25 | claimed 09:40 | returned 09:50 | corrected 10:30 | approval recorded 11:00 | closed 11:10
+SR-104 | received 10:00 | queued 10:05 | claimed 10:50 | closed 11:10 | approval recorded 11:20
+SR-105 | received 10:10 | queued 10:15 | claimed 10:35 | approval recorded 11:00 | closed 11:15
+SR-106 | received 10:20 | queued 10:25 | claimed 12:25 | returned 12:35 | corrected 13:05 | approval recorded 13:40 | closed 13:50
+
+These records are constructed for practice; all times are on the date shown.
+
+Verified course plan date: 2026-11-04

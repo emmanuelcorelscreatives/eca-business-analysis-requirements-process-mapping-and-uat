@@ -1,0 +1,30 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 28: Interface mapping
+Resource: Service Request Interface Map Worksheet
+Purpose: Provide a reusable interface-map template and the completed service-request example used in the lesson.
+
+COMPLETED SAMPLE
+
+Interface Ref	Trigger	Source	Target	Required Input	Success Response	Error Response	Recovery or Next Action
+IF-01	Employee selects Submit request after completing the form	Request Portal	Request Service	requesterReference; categoryCode; description; requestedDate	REQUEST_ACCEPTED; requestReference; status = Submitted; submittedAt	CATEGORY_REQUIRED | Choose a category.; DATE_IN_PAST | Requested date must be November 4, 2026 or later.; SERVICE_UNAVAILABLE | The request could not be submitted. Try again.	Keep entered values; highlight the correctable field; offer retry for temporary unavailability.
+IF-02	Request accepted	Request Service	Work Queue	requestReference; categoryCode; priorityCode; submittedAt	QUEUE_ACCEPTED; queueReference	QUEUE_UNAVAILABLE	Retry automatically; retain status Submitted; show assignment Pending.
+IF-03	Employee selects Find request	Request Portal	Request Service	requestReference; requesterReference	STATUS_FOUND; requestReference; status; lastUpdatedAt	REQUEST_NOT_FOUND | No matching request was found.; SERVICE_UNAVAILABLE | Status is temporarily unavailable. Try again.	Check the reference for not found; offer retry for temporary unavailability.
+
+BLANK TEMPLATE
+
+Interface Ref	Trigger	Source	Target	Required Input	Success Response	Error Response	Recovery or Next Action
+IF-__							
+IF-__							
+IF-__							
+IF-__							
+
+WORKING QUESTIONS
+1. What observable event starts this exchange?
+2. Which participant or system produces the information?
+3. Which participant or system receives and processes it?
+4. Which exact fields must be present?
+5. What response proves that the exchange succeeded?
+6. Which expected failures need distinct response codes or messages?
+7. What should the employee or system do after each failure?
+8. Does the response describe only what has actually happened at this point in the process?
+
+Verified course plan date: 2026-11-04

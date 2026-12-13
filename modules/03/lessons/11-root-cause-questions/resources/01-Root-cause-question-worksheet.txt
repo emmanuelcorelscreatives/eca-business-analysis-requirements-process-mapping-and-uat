@@ -1,0 +1,32 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 11: Root-cause questions
+Resource: Root-cause question worksheet
+Purpose: Practice turning a documented process symptom into competing, evidence-testable investigation questions.
+
+Practice case (illustrative records, not real operational findings)
+SR-104: received Monday 09:00; details marked complete Monday 09:05; routed to service team Monday 10:00; owner assigned Tuesday 11:00.
+SR-105: routed to service team Monday 09:10; owner assigned Monday 09:25.
+
+Fill in for a pain point from your own notes:
+Observed symptom, including the step and measure: ____________________
+What is recorded, and what is still an interpretation? ____________________
+Possible explanation A: ____________________
+If A is right, what would you expect to find? ____________________
+What finding would weaken A? ____________________
+Open question testing A: ____________________
+Record or person who could help answer it: ____________________
+Possible explanation B: ____________________
+If B is right, what would you expect to find? ____________________
+What finding would weaken B? ____________________
+Open question testing B: ____________________
+Record or person who could help answer it: ____________________
+Could both explanations contribute? What evidence would help tell? ____________________
+
+Worked example for SR-104:
+Symptom: owner assignment was recorded 25 elapsed hours after routing; this interval includes overnight time.
+A — Work was ahead in the team's queue. Ask: How many requests were ahead of SR-104 when it appeared in the team queue, and who was available to assign them? Check queue history, assignment times, and the team's account of its practice. A prompt queue appearance with a backlog would support further investigation; an empty queue would weaken this explanation.
+B — The request was not visible to the team promptly. Ask: When did SR-104 first appear in the team's working queue, compared with its recorded routing time? Check permitted event history and the team's account of how incoming work is noticed. Prompt visibility would weaken an explanation based on a long routing-to-visibility delay.
+C — Ownership was unclear. Ask: Once SR-104 was visible, what rule identified its owner, and how was that rule applied? Check the working procedure, request category, relevant accounts, and any clarification or reassignment record. Consistent identification of one owner would weaken this explanation.
+
+Final check: Does each question test an explanation rather than repeat the symptom, assume blame, or propose a fix? Have you written down a finding that could weaken each explanation?
+
+Verified course plan date: 2026-11-04

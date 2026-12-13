@@ -1,0 +1,38 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 4: Elicitation plan
+Resource: Elicitation Method Match Checklist
+Purpose: Helps the learner select and verify an appropriate method for every information need.
+
+METHOD MATCH
+
+Use document review when:
+[ ] The information may already exist in a form, procedure, policy, report, instruction, contract, log definition, or system document.
+[ ] You need approved wording, formal rules, recorded measures, document ownership, or version information.
+[ ] Reviewing the material first will produce more focused questions for later sessions.
+
+Use an interview when:
+[ ] You need individual experience, detailed decision logic, examples, or follow-up questions.
+[ ] The subject may be sensitive or participants may be influenced by a group.
+[ ] One person or one role holds specialist information.
+[ ] You need someone to demonstrate or walk through a recent example.
+
+Use a workshop when:
+[ ] The answer depends on several roles comparing information or building a shared picture.
+[ ] Participants need to mark handoffs, compare terminology, or identify connected decision points together.
+[ ] Interaction between participants will produce information that separate sessions would not produce efficiently.
+
+CHECK EACH PLAN ROW
+[ ] The information need is specific enough to investigate.
+[ ] The named participant or document is a credible source for that need.
+[ ] The reason explains why the selected method fits.
+[ ] Interview prompts request examples, actions, and decisions rather than only yes-or-no answers.
+[ ] Workshop instructions describe a visible activity or output rather than a general discussion.
+[ ] Document-review instructions name the exact records and details to inspect.
+[ ] The planned output is concrete and usable.
+[ ] The sequence allows document findings to focus interviews and workshops.
+[ ] Participants receive accessible materials and necessary pre-reading.
+[ ] Note-taking, recording consent, and secure storage are arranged where applicable.
+
+FINAL READ-THROUGH
+To learn this information, I will engage this source, use this method, ask or inspect these items, and expect this output.
+
+Verified course plan date: 2026-11-04

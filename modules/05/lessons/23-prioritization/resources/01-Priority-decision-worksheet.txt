@@ -1,0 +1,20 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 23: Prioritization
+Resource: Priority decision worksheet
+Purpose: Give students a reusable structure for recording stakeholder-supported priorities and unresolved decisions.
+
+Change purpose: ____________________
+Timeframe or release being prioritized: ____________________
+Relevant constraints: ____________________
+Decision-maker for unresolved priorities: ____________________
+
+For each need, record:
+1. Need: ____________________
+2. Stakeholder view: Who supports it, and what do they say it will achieve? ____________________
+3. Consequence if deferred: What would happen during this timeframe? Is there a workable alternative? ____________________
+4. Priority: Agreed must-have / Agreed desirable / Desirable for later review / Proposed priority, pending decision: ____________________
+5. Reason: Link the priority to the change purpose, consequence, and constraint. ____________________
+6. Decision and owner: Record who agreed, or name the decision-maker and the question still open. ____________________
+
+Before treating a priority as agreed, check that its reason and decision status agree with each other. Keep competing stakeholder views visible when a decision is pending.
+
+Verified course plan date: 2026-11-04

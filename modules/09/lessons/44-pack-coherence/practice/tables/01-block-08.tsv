@@ -1,0 +1,2 @@
+Test	Journey	Starting status	Expected outcome	Observed outcome	Assessment	Requirement
+T-04	Cancel equipment ticket after approval	Approved	Cancelled	Blocked; remains Approved	Fail - product defect	R-04

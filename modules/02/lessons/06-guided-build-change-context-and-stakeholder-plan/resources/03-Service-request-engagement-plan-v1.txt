@@ -1,0 +1,41 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 6: Guided build: Change context and stakeholder plan
+Resource: Service request engagement plan v1
+Purpose: Complete example of the companion output, aligned to the brief and its two distinct approvals.
+
+Source: Service request stage brief v1; companion: Service request change brief v1.
+
+Purpose
+Obtain and confirm enough information to support Lena Ortiz’s investigation decision and, if authorized, examine the existing service-request process within the agreed boundaries.
+
+Lena Ortiz — investigation approver
+Need: decision on the investigation’s purpose and boundaries.
+Method and timing: send the change brief for review before investigation begins; request an explicit authorize-or-decline decision and any boundary changes.
+Receive and record: the brief, then a recorded decision or explicitly pending status. Silence is not approval.
+
+Mateo Singh — records-access approver
+Need: decision on whether analysts may inspect redacted request records and under what conditions.
+Method and timing: send the record-review purpose and proposed fields before requesting or inspecting records. Obtain and record the access decision before any record walkthrough.
+Receive and record: the access request, his conditions, and a recorded decision or explicitly pending status. Conversations and procedure review do not imply records access.
+
+Service desk agents — users and information sources
+Need: descriptions of intake, first assignment, returned requests, and actual handoffs.
+Method and timing: short interviews after Lena authorizes the investigation; request examples without personal details.
+Receive and confirm: a concise account of each interview for correction. Agents advise; they do not approve the investigation.
+
+Team leads — owners and information sources
+Need: handoff expectations, team responsibilities, and differences between teams’ accounts.
+Method and timing: joint discussion after agent interviews.
+Receive and confirm: points of agreement and unresolved differences for correction. Confirmation of an account is not proof that every request follows it.
+
+Records administrator — information source and affected party
+Need: applicable procedure version, available record fields, and how redacted records could be retrieved if access is granted.
+Method and timing: document review after Lena’s authorization; arrange a record walkthrough only after Mateo approves access.
+Receive and confirm: procedure-versus-record questions and a short summary of field meanings for correction. The administrator does not approve the investigation or records access.
+
+Open items and follow-up
+Unresolved: Do all teams use the same intake route? Ask agents, then compare team-lead accounts.
+Unresolved: Do returned requests keep their original owner? Ask agents and team leads.
+Unresolved: Do available records capture handoff reasons? Ask the records administrator about field meanings; inspect redacted records only if Mateo approves access.
+Keep these items open until the relevant information has been collected and checked.
+
+Verified course plan date: 2026-11-04

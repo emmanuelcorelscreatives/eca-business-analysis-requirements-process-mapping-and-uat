@@ -1,0 +1,28 @@
+%% Current-state v1.0 | 2026-11-04 | P1 revision 2; R-2040 to R-2042
+flowchart LR
+  subgraph Requester
+    A["Submit request [R-2040-1; R-2041-1; R-2042-1]"]
+    Q["Supply manager [R-2041-5]"]
+  end
+  subgraph Coordinator
+    B["Log request [R-2040-2; R-2041-2; R-2042-2]"]
+    D["Send to owner [R-2040-2; R-2041-6; R-2042-2]"]
+    I["Send incomplete request to owner [R-2041-2]"]
+    H["Ask requester for manager [R-2041-4]"]
+    J["Notify rejection and close [R-2042-4]"]
+    K["Notify completion and close [R-2040-5; R-2041-9]"]
+  end
+  subgraph FolderOwner["Folder owner"]
+    E{"Owner review [R-2040-3; R-2041-7; R-2042-3]"}
+    F["Return for missing manager [R-2041-3]"]
+  end
+  subgraph AccessTeam["Access team"]
+    G["Grant access [R-2040-4; R-2041-8]"]
+  end
+  A --> B
+  B -- "Manager recorded" --> D
+  B -- "Missing; still routed" --> I
+  D --> E
+  I --> F --> H --> Q --> D
+  E -- "Approve" --> G --> K
+  E -- "Reject" --> J

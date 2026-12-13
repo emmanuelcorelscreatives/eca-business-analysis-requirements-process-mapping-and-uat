@@ -1,0 +1,50 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 19: Challenge and review: Future-state process design
+Resource: service-request-decision.txt
+Purpose: Worked decision record and reusable independent-review worksheet.
+
+SERVICE-REQUEST WORKED DECISION
+Changed input: E4 and the preserved changed-draft diagram.
+Proposed step: Mandatory manager approval after the mandatory-field check.
+Affected routes: Both complete-request routes pass through manager approval before the safety-concern decision. A manager refusal closes the request.
+Expected versus draft: E3 routes a complete request toward coordinator assignment, with operations-lead review first only when a safety concern is flagged. E4 adds manager approval to both routes and adds a closure outcome.
+Decision: Do not include mandatory manager approval or its closure branch in this design.
+Reason: E3 supplies the conditions and destinations for complete requests. E4 provides no supporting need or rule for the additional gate or closure. The added gate interrupts the agreed routes.
+Retained changes: Form check for mandatory fields (E3); return for completion when information is missing (E3); operations-lead review when a safety concern is flagged, including its cleared and not-cleared outcomes (E3).
+Open question for process owner: Does a separate policy require manager authorization for any category of request? Do not represent the answer as an agreed step unless it is established and a revised design is decided.
+Reviewed map: service-request-reviewed.drawio. Keep the changed draft separately.
+
+EQUIPMENT-REPAIR INDEPENDENT REVIEW
+Changed input preserved as: ____________________
+
+Route check — incomplete request:
+Expected from R3: ____________________
+Route in my map: ____________________
+Difference or confirmation: ____________________
+
+Route check — complete ordinary request:
+Expected from R3: ____________________
+Route in my map: ____________________
+Difference or confirmation: ____________________
+
+Route check — complete urgent-safety request:
+Expected from R3: ____________________
+Route in my map, including both safety outcomes: ____________________
+Difference or confirmation: ____________________
+
+Changed step 1 — added, removed, or modified: ____________________
+Reason and supporting case entry: ____________________
+Changed step 2 — added, removed, or modified: ____________________
+Reason and supporting case entry: ____________________
+Changed step 3 — added, removed, or modified: ____________________
+Reason and supporting case entry: ____________________
+Continue until EVERY changed step has a documented reason.
+
+Suggested director step and its effect on routes: ____________________
+Decision on director step: ____________________
+Reason and supporting case entry: ____________________
+Open question, if any, and person to answer it: ____________________
+Revised map saved as: ____________________
+
+Completion check: The changed input is retained; all three routes have been compared; the revised map has no unexplained destination; every added, removed, or modified step has a stated reason tied to the case; and the director decision is recorded.
+
+Verified course plan date: 2026-11-04

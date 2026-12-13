@@ -1,0 +1,25 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 18: Guided build: Future-state process design
+Resource: change-rationale.txt
+Purpose: Links each changed part of the map to the supplied need and records its practical effect.
+
+CHANGE RATIONALE — SERVICE-REQUEST FUTURE STATE
+
+Queue entry — N1. Replace scattered intake records with one entry maintained by the service desk. The queue must retain request details; no automatic capture is assumed.
+
+Completeness check, return, update, and recheck — N2. Prevent fulfillment with missing details and keep rework attached to the same request. The desk checks and updates the entry; the requester supplies missing information.
+
+Access routing and owner decision — N3 and C1. Keep the existing non-access fulfillment route while sending access requests to the service owner. This does not add an approval gate for non-access requests.
+
+Recorded approval before fulfillment — N3. Make the access decision available with the request before the desk fulfills it. The owner decides; the desk records the decision and performs fulfillment.
+
+Two-working-day check and lead follow-up — N5. Give an unanswered approval a visible route without making the lead a substitute approver. The request stays pending if the owner still does not respond. No automatic reminder is assumed.
+
+Rejection notice and rejected closure — N4 and N7. Tell the requester the owner declined and retain a distinct outcome and closure time.
+
+Withdrawal and cancelled closure — N6 and N7. End a request withdrawn while awaiting owner approval without treating withdrawal as owner rejection.
+
+Fulfilled closure — N7. Record the outcome and closure time after permitted fulfillment. Fulfillment itself remains on the established service-desk route.
+
+Decisions to resolve before treating this design as a complete operating instruction: required details by service type; confirmation of a requester withdrawal; handling continued silence after lead follow-up.
+
+Verified course plan date: 2026-11-04

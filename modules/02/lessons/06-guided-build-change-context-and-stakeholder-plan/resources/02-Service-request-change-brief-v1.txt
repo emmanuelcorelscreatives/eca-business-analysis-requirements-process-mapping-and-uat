@@ -1,0 +1,30 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 6: Guided build: Change context and stakeholder plan
+Resource: Service request change brief v1
+Purpose: Complete example of the first output, ready to enter in the demonstrated document.
+
+Source: Service request stage brief v1
+
+Decision requested
+Lena Ortiz to decide whether to authorize a current-state investigation of service-request intake, assignment, handoffs, and closure.
+
+Why this decision is needed
+The service desk reports repeated reassignment and unclear handoff reasons. Their frequency, causes, and effects have not yet been established.
+
+Desired outcome
+Staff can identify the responsible team and understand why a service request moved. No particular solution has been selected.
+
+Boundaries
+Investigate intake, assignment, handoffs, and closure within Service Operations. Compare the documented procedure with staff accounts and, if access is approved, redacted request records. This request does not authorize a new application, a revised approval policy, or changes to other service lines.
+
+Decisions and conditions
+Lena Ortiz: decision on whether to authorize the investigation; status: pending.
+Mateo Singh: decision on access to redacted request records before any record review; status: pending.
+Mateo’s access decision does not replace Lena’s investigation decision. If record access is declined, document review and staff conversations can still be proposed, but questions requiring records remain open.
+
+Questions for the investigation
+Where does a request enter? How is the first team chosen? When and why does a handoff occur? Who records its reason? What happens if a request cannot be assigned or is returned? How is closure recorded? Where do the documented procedure, staff accounts, and permitted records agree or differ?
+
+Evidence position
+The reported concern is a starting account, not a measured pattern. The proposed explanations for reassignment and unclear reasons remain questions until investigated.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,76 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 47: Handover
+Resource: Sample service-request handover pack
+Purpose: Complete fictional file contents and folder layout for following the demonstrated handover.
+
+Training example only. Create the folders and save each section below as the file named in its heading. In the demonstration, E-02 starts at the pack root and is moved into 02_EVIDENCE; 00_START_HERE.txt is written during the lesson.
+
+ServiceRequestPack\00_START_HERE.txt
+Service-request analysis pack
+Reference version: v1.0
+Status: Training example snapshot; D-01 remains open. The version label does not indicate approval of the open decision.
+Pack custodian: Analyst
+Business decision owner: Service Owner
+
+Start here:
+1. Read 01_BASELINE\v1.0\Service_Request_Analysis.txt.
+2. Follow its evidence references to 02_EVIDENCE\E-01_Procedure_Excerpt.txt and 02_EVIDENCE\E-02_Request_Log_Excerpt.txt.
+3. Check 03_DECISIONS\D-01_Duplicate_Routing.txt for the open question.
+4. Read 04_CHANGE\Revision_Guide.txt before proposing an edit.
+5. Read 05_HANDOVER\Handover_Notes.txt for access, setup, and follow-up.
+Do not treat a draft as the reference version. Ask the pack custodian about file access and the Service Owner about the business decision.
+
+ServiceRequestPack\01_BASELINE\v1.0\Service_Request_Analysis.txt
+Example snapshot: v1.0
+Purpose: Describe the shareable training example of a service-request analysis.
+Business outcome: Route requests with a recorded location without repeating the intake check.
+Illustrative flow: Request submitted -> location checked -> missing location returned to requester; present location routed to service desk.
+R-01: At intake, a request without a location is returned to the requester with the message 'Location required'.
+Evidence references: E-01 describes the example location check; E-02 illustrates a returned request.
+Planned test reference: T-01 would check the missing-location response. No test result is asserted in this pack.
+Open decision: D-01 concerns duplicate-request escalation ownership. No duplicate-escalation rule is included in this snapshot.
+Status note: This is a training example reference copy, not a statement that the open decision has been approved.
+
+ServiceRequestPack\02_EVIDENCE\E-01_Procedure_Excerpt.txt
+E-01 | Fictional training procedure excerpt
+Context: Example intake procedure supplied for this exercise.
+Excerpt: Check whether the request contains a location before routing it. If the location is absent, return the request to the requester.
+Use: Supports the location-check path described in the example analysis.
+
+ServiceRequestPack\02_EVIDENCE\E-02_Request_Log_Excerpt.txt
+E-02 | Fictional training record excerpt
+Context: Example returned-request record supplied for this exercise.
+Status: Returned to requester.
+Reason: Missing location.
+Sharing note: No person name, address, or request identifier is included.
+Use: Illustrates a returned request; it does not establish how often this occurs.
+
+ServiceRequestPack\03_DECISIONS\D-01_Duplicate_Routing.txt
+D-01 | Duplicate-request escalation ownership
+Question: Who owns escalation when a duplicate request is identified?
+Options for review: Service desk or operations team.
+Decision owner: Service Owner.
+Status: OPEN.
+Outcome and decision date: Not recorded while open.
+Baseline effect: Do not add a duplicate-escalation rule to v1.0. If a decision is recorded, assess its effect and use the revision guide.
+
+ServiceRequestPack\04_CHANGE\Revision_Guide.txt
+Revision and recovery guide
+Reference copy: 01_BASELINE\v1.0\Service_Request_Analysis.txt. Do not overwrite it for a proposed change.
+1. Describe the requested change. Identify affected analysis files, evidence references, decisions, and planned test references.
+2. Record the proposer, actual submission date, reason, supporting evidence, and decision needed.
+3. Copy the reference version into a separately labelled draft, such as 01_BASELINE\v1.1-draft. Edit the draft, not v1.0.
+4. Ask the named business decision owner to resolve business choices. Record the outcome, decision owner, and actual decision date in the decision record.
+5. Have the pack custodian check references and record what changed. Only after the agreed review should the custodian identify a new reference version in 00_START_HERE.txt.
+Recovery: Retain the last reference copy. If a draft is rejected or damaged, return to that copy, record the reason, and correct or replace the draft. Check that the start-here guide still points to the intended reference version. If the shared workspace provides file history, it can assist recovery; do not rely on it as the only explanation of what changed.
+
+ServiceRequestPack\05_HANDOVER\Handover_Notes.txt
+Handover notes | Training example
+Setup: A file browser and an application that reads plain-text .txt files are sufficient to read this example. Keep the pack in an approved shared location.
+Ownership: Analyst is the pack custodian and maintains filenames, references, and the entry guide. Service Owner resolves business decision D-01.
+Access: Give intended reviewers reading access to the whole shared pack. Reserve editing access for the agreed custodian. Confirm an intended reviewer can open 00_START_HERE.txt and each referenced file from their own account.
+Open issue: D-01, duplicate-request escalation ownership, remains open. Do not describe an escalation rule as agreed while it remains open.
+Next reasonable improvement: Obtain and record the Service Owner's decision on D-01; then assess the affected analysis and revise through 04_CHANGE\Revision_Guide.txt.
+Source access: If an original source must remain restricted, identify its approved access owner without copying restricted values into this pack.
+Before sharing: Check for confidential values, private identifiers, inaccessible file references, and a start-here guide pointing to the wrong version.
+
+Verified course plan date: 2026-11-04

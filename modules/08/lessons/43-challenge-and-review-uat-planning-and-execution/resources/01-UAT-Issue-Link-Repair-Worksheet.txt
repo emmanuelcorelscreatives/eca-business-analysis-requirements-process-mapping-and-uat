@@ -1,0 +1,89 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 43: Challenge and review: UAT planning and execution
+Resource: UAT Issue Link Repair Worksheet
+Purpose: Provide the complete scenario data and a reusable structure for correcting a UAT issue that lacks a defensible requirement link.
+
+UAT ISSUE LINK REPAIR WORKSHEET
+
+SCENARIO
+Issue ID: UAT-I-006
+Original report: High priority request goes to wrong place. Defect. Please fix.
+Original classification: Defect
+Original status: Draft
+Missing information: Approved requirement link, exact configuration, fixture reference, expected result, actual result, evidence reference, and classification rationale.
+
+EXECUTED CASE
+UAT case: UAT-07
+Requirement reference in case: REQ-F-017
+Environment: Service Request UAT
+Build: 2.6.0-rc3
+Ruleset: RS-2026-10-28
+Fixture: FIX-UAT-07-B
+Request type: Access
+Urgency: High
+Business impact: Department blocked
+Description: Payroll team cannot access month-end reports
+
+APPROVED REQUIREMENT
+Requirement ID: REQ-F-017
+Baseline: 1.4
+Status: Approved
+Approved date: 2026-10-30
+Requirement: When a valid request has Urgency set to High and Business impact set to Department blocked, submitting the request must assign it to Urgent Operations and display Sent for urgent review.
+Acceptance criterion: AC-2
+Expected assigned queue: Urgent Operations
+Expected confirmation: Sent for urgent review
+
+OBSERVED SIMULATED RESPONSE
+Request ID: SR-UAT-1048
+Status: Submitted
+Actual assigned queue: Standard Operations
+Actual confirmation: Request submitted
+Evidence reference: EV-UAT-07-R2.png
+
+CORRECTED ISSUE RECORD
+Issue ID: UAT-I-006
+Original report: High priority request goes to wrong place. Defect. Please fix.
+Reviewed description: High-urgency, department-blocking request routes to Standard Operations instead of Urgent Operations.
+UAT case: UAT-07
+Requirement link: REQ-F-017 / AC-2
+Environment: Service Request UAT
+Configuration: Build 2.6.0-rc3; ruleset RS-2026-10-28
+Fixture: FIX-UAT-07-B
+Expected result: Assign to Urgent Operations and display Sent for urgent review.
+Actual result: Assigned to Standard Operations and displayed Request submitted.
+Evidence: SR-UAT-1048; EV-UAT-07-R2.png
+Classification: Defect
+Status: Open - triage
+Review date: 2026-11-04
+Correction rationale: The fixture satisfies both conditions in approved requirement REQ-F-017. The observed queue and confirmation differ from AC-2.
+
+CLASSIFICATION DECISION
+Use Defect when an approved requirement states an observable expected result and the reproduced result conflicts with it under the stated conditions.
+Use Unresolved specification question when the available requirement does not define the behavior needed to judge the result.
+Do not infer a technical root cause from the visible response unless separate evidence supports that cause.
+
+INDEPENDENT EXECUTION ASSIGNMENT
+Assignment ID: IND-UAT-07-01
+Assigned to: Jordan Okafor
+Case: UAT-07
+Requirement link: REQ-F-017 / AC-2
+Environment: Service Request UAT
+Build: 2.6.0-rc3
+Ruleset: RS-2026-10-28
+Fixture: FIX-UAT-07-B
+Execution condition: Fresh session; do not review the prior actual result until after submission.
+Status: Assigned
+Observed result: Leave blank until independently executed.
+Evidence: Leave blank until independently executed.
+Linked issue: Enter UAT-I-006 only if the same finding is reproduced.
+
+COMPLETION TEST
+1. The original report is retained.
+2. The reproduction data identifies the case, fixture, environment, build, and ruleset.
+3. Expected and actual results use observable wording.
+4. The linked requirement is approved and applies to the fixture conditions.
+5. The classification rationale explains the comparison without guessing a cause.
+6. Independent execution is assigned without pre-filling a result.
+7. Every completed defect and acceptance result links to an agreed requirement.
+
+Verified course plan date: 2026-11-04

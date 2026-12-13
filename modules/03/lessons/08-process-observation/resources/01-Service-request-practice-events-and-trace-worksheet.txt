@@ -1,0 +1,45 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 8: Process observation
+Resource: Service-request practice events and trace worksheet
+Purpose: Provides fictional event records to paste into Google Sheets and a reusable structure for tracing each request.
+
+Copy only the tab-separated block below into cell A1 of a blank sheet. Each line is one recorded event. Keep the event IDs when you create your trace.
+
+Event ID	Request	Time	Actor	Recorded action	Sent to
+E01	SR-101	09:00	Requester	Submits access request with required details	Portal
+E02	SR-101	09:01	Portal	Creates request and queues it	Service Desk
+E03	SR-101	09:15	Service Desk	Checks details; sends request for decision	Service Owner
+E04	SR-101	10:10	Service Owner	Approves and forwards request	Fulfilment
+E05	SR-101	11:00	Fulfilment	Grants access; marks request fulfilled	Portal
+E06	SR-101	11:05	Portal	Sends completion notice	Requester
+E07	SR-102	09:05	Requester	Submits equipment request without delivery address	Portal
+E08	SR-102	09:06	Portal	Creates request and queues it	Service Desk
+E09	SR-102	09:20	Service Desk	Requests missing delivery address	Requester
+E10	SR-102	12:00	Requester	Supplies delivery address	Service Desk
+E11	SR-102	12:15	Service Desk	Checks supplied address; sends request for decision	Service Owner
+E12	SR-102	13:00	Service Owner	Approves and forwards request	Fulfilment
+E13	SR-102	13:40	Fulfilment	Ships equipment; marks request fulfilled	Portal
+E14	SR-102	13:45	Portal	Sends completion notice	Requester
+E15	SR-103	09:07	Requester	Submits restricted-software request	Portal
+E16	SR-103	09:08	Portal	Creates request and queues it	Service Desk
+E17	SR-103	09:25	Service Desk	Sends request for restricted-software review	Security Reviewer
+E18	SR-103	10:00	Security Reviewer	Requests owner confirmation; returns request	Service Desk
+E19	SR-103	10:15	Service Desk	Asks for owner decision	Service Owner
+E20	SR-103	11:15	Service Owner	Rejects request	Service Desk
+E21	SR-103	11:20	Service Desk	Closes request as rejected	Portal
+E22	SR-103	11:22	Portal	Sends rejection notice	Requester
+E23	SR-104	09:10	Requester	Submits access request	Portal
+E24	SR-104	09:11	Portal	Creates request and queues it	Service Desk
+E25	SR-104	09:30	Service Desk	Checks details; sends request for decision	Service Owner
+E26	SR-104	10:20	Service Owner	Approves and forwards request	Fulfilment
+E27	SR-104	10:35	Requester	Asks to cancel request	Service Desk
+E28	SR-104	10:40	Service Desk	Forwards cancellation message	Fulfilment
+E29	SR-104	10:50	Fulfilment	Confirms no access was granted	Service Desk
+E30	SR-104	11:00	Service Desk	Closes request as cancelled	Portal
+E31	SR-104	11:01	Portal	Sends cancellation notice	Requester
+
+On a second sheet, create these five columns:
+Request	Event path	Handoffs	Branch trigger	Ending
+
+For each request, record its event IDs in order. Name each actor-to-recipient handoff, mark where a return, review, or cancellation enters, and finish with the recorded outcome. For SR-104, show the Requester’s cancellation message entering after the approved request has gone to Fulfilment; do not turn that message into an action by Fulfilment. Check every ending against the final events for that request.
+
+Verified course plan date: 2026-11-04

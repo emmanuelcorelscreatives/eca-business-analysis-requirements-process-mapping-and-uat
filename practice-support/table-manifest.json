@@ -1,0 +1,174 @@
+{
+  "modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Context.tsv": {
+    "rows": 6,
+    "columns": 2
+  },
+  "modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Dictionary.tsv": {
+    "rows": 8,
+    "columns": 6
+  },
+  "modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Rules.tsv": {
+    "rows": 8,
+    "columns": 3
+  },
+  "modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Interface.tsv": {
+    "rows": 5,
+    "columns": 5
+  },
+  "modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Access.tsv": {
+    "rows": 5,
+    "columns": 4
+  },
+  "modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Checks.tsv": {
+    "rows": 3,
+    "columns": 10
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Catalogue---Before.tsv": {
+    "rows": 4,
+    "columns": 9
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Review-Check.tsv": {
+    "rows": 4,
+    "columns": 4
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Conflict-Input.tsv": {
+    "rows": 4,
+    "columns": 3
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Expected-vs-Observed---Before.tsv": {
+    "rows": 3,
+    "columns": 4
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Decision-Log---Open.tsv": {
+    "rows": 2,
+    "columns": 7
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Decision-Log---Decided.tsv": {
+    "rows": 2,
+    "columns": 7
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Catalogue---Corrected.tsv": {
+    "rows": 2,
+    "columns": 9
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Expected-vs-Observed---After.tsv": {
+    "rows": 3,
+    "columns": 6
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Unsupported-Edits.tsv": {
+    "rows": 5,
+    "columns": 3
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Independent-Challenge.tsv": {
+    "rows": 4,
+    "columns": 9
+  },
+  "modules/05/lessons/25-challenge-and-review-requirements-and-acceptance-criteria/practice/tables/Independent-Evidence.tsv": {
+    "rows": 4,
+    "columns": 3
+  },
+  "modules/01/lessons/01-course-introduction-and-landing-page-video/practice/tables/01-block-01.tsv": {
+    "rows": 9,
+    "columns": 3
+  },
+  "modules/02/lessons/04-elicitation-plan/practice/tables/01-block-01.tsv": {
+    "rows": 7,
+    "columns": 2
+  },
+  "modules/02/lessons/04-elicitation-plan/practice/tables/01-block-02.tsv": {
+    "rows": 6,
+    "columns": 8
+  },
+  "modules/02/lessons/04-elicitation-plan/practice/tables/01-block-03.tsv": {
+    "rows": 6,
+    "columns": 8
+  },
+  "modules/03/lessons/08-process-observation/practice/tables/01-block-01.tsv": {
+    "rows": 32,
+    "columns": 6
+  },
+  "modules/03/lessons/08-process-observation/practice/tables/01-block-02.tsv": {
+    "rows": 1,
+    "columns": 5
+  },
+  "modules/03/lessons/09-evidence-collection/practice/tables/01-block-01.tsv": {
+    "rows": 6,
+    "columns": 3
+  },
+  "modules/03/lessons/09-evidence-collection/practice/tables/01-block-02.tsv": {
+    "rows": 19,
+    "columns": 5
+  },
+  "modules/03/lessons/09-evidence-collection/practice/tables/01-block-03.tsv": {
+    "rows": 6,
+    "columns": 7
+  },
+  "modules/05/lessons/24-guided-build-requirements-and-acceptance-criteria/practice/tables/01-block-01.tsv": {
+    "rows": 13,
+    "columns": 2
+  },
+  "modules/05/lessons/24-guided-build-requirements-and-acceptance-criteria/practice/tables/01-block-02.tsv": {
+    "rows": 12,
+    "columns": 9
+  },
+  "modules/07/lessons/32-traceability-matrix/practice/tables/01-block-01.tsv": {
+    "rows": 16,
+    "columns": 2
+  },
+  "modules/07/lessons/32-traceability-matrix/practice/tables/01-block-02.tsv": {
+    "rows": 6,
+    "columns": 5
+  },
+  "modules/07/lessons/35-versioning/practice/tables/01-block-01.tsv": {
+    "rows": 2,
+    "columns": 3
+  },
+  "modules/07/lessons/35-versioning/practice/tables/01-block-02.tsv": {
+    "rows": 2,
+    "columns": 3
+  },
+  "modules/07/lessons/35-versioning/practice/tables/01-block-03.tsv": {
+    "rows": 3,
+    "columns": 7
+  },
+  "modules/07/lessons/35-versioning/practice/tables/01-block-04.tsv": {
+    "rows": 3,
+    "columns": 9
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-01.tsv": {
+    "rows": 6,
+    "columns": 5
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-02.tsv": {
+    "rows": 6,
+    "columns": 2
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-03.tsv": {
+    "rows": 3,
+    "columns": 4
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-04.tsv": {
+    "rows": 4,
+    "columns": 4
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-05.tsv": {
+    "rows": 3,
+    "columns": 3
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-06.tsv": {
+    "rows": 4,
+    "columns": 3
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-07.tsv": {
+    "rows": 3,
+    "columns": 4
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-08.tsv": {
+    "rows": 2,
+    "columns": 7
+  },
+  "modules/09/lessons/44-pack-coherence/practice/tables/01-block-09.tsv": {
+    "rows": 2,
+    "columns": 6
+  }
+}

@@ -1,0 +1,21 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 10: Pain points
+Resource: Pain-point working note
+Purpose: Provide a reusable structure and a completed example for describing process problems without assuming their causes.
+
+For each point, record: process location; observation; start and end events or counting rule; time unit if applicable; included records and denominator; record IDs; immediate observable impact; limits on what the records show.
+
+Completed example, sample of six completed requests on 2026-10-06:
+1. Queue to handler. Measure: elapsed clock minutes from queued to claimed. SR-101 65; SR-102 120; SR-103 15; SR-104 45; SR-105 20; SR-106 120. Comparison: more than 60 minutes, used for this exercise rather than as an agreed service target. Finding: 3 of 6 requests exceeded that comparison. Impact: time passed before handling began. If either timestamp is missing, mark the interval unavailable and report the number of usable records.
+2. Review return loop. Count a request when a return for missing information is followed by a correction. Finding: SR-103 and SR-106, or 2 of 6 requests. Return-to-correction intervals: 40 and 30 elapsed minutes. Impact: another handoff and handling pass. Count requests separately from return events if multiple returns occur.
+3. Approval to closure. Compare the recorded event order with the stated procedure. Finding: SR-104 closed at 11:10 and had approval recorded at 11:20; 1 of 6 sampled closures had approval recorded after closure. Impact: the required approval record was absent at the point of closure. This finding does not establish that approval never occurred.
+
+Your process: __________
+Sample period and included records: __________
+Process location: __________
+Observed events and record IDs: __________
+Measure definition and denominator: __________
+Result: __________
+Immediate impact: __________
+What the records do not establish: __________
+
+Verified course plan date: 2026-11-04

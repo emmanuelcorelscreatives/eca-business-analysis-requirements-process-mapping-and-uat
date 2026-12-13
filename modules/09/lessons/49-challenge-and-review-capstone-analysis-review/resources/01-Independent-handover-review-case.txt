@@ -1,0 +1,38 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 49: Challenge and review: Capstone analysis review
+Resource: Independent handover review case
+Purpose: Provide a complete fictional changed record, baseline rule and authorized scenario decision for repeating the review.
+
+EXAMPLE CASE — SERVICE-REQUEST ROUTING
+
+Baseline pack: v1.0
+BR-01: Route submitted service requests according to estimated cost.
+R-07: Cost below $500: route to service queue. Cost above $500: require manager approval before service queue.
+P-03: Submitted -> cost check -> below $500: service queue; above $500: manager approval -> service queue if approved, Rejected if denied.
+T-01: $400 -> Queued for service without manager approval.
+T-02: $600 -> Pending manager approval before service queue.
+Trace: BR-01 -> R-07 -> P-03 -> T-01, T-02.
+Handover authority: Service Operations Owner, Mira Patel, decides routing policy.
+
+CHANGED RECORD
+Request ID: SR-204
+Item: Replacement meeting-room projector
+Submission status: Submitted
+Estimated cost: $500
+Other required fields: Present
+
+INDEPENDENT REVIEW NOTE
+Reviewer: Jordan Lee
+Expected ability: Determine next status, responsible queue, approval need and one testable expected result from the pack alone.
+Observed ability: The $400 and $600 records have written branches. The $500 record matches neither branch. No agreed expected result can be identified for $500.
+
+SCENARIO DECISION PROVIDED TO THE ANALYST
+Decision ID: D-01
+Authority: Mira Patel, Service Operations Owner
+Decision date: 2026-10-14
+Affected rule: R-07
+Decision: A request at exactly $500 requires manager approval before it enters the service queue.
+Rationale: Include the threshold amount in the approval branch.
+
+Use the decision above only for this fictional case. In another review, a proposed outcome remains open until its authorized owner decides.
+
+Verified course plan date: 2026-11-04

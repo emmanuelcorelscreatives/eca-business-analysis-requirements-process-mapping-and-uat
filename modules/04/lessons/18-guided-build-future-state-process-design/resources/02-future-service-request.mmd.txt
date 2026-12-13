@@ -1,0 +1,49 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 18: Guided build: Future-state process design
+Resource: future-service-request.mmd
+Purpose: Editable Mermaid flowchart source for the primary demonstration.
+
+flowchart TD
+  subgraph requester["Requester"]
+    S([Submit service request])
+    M[Provide missing details]
+  end
+  subgraph desk["Service desk"]
+    I[Record request in queue]
+    C{Required details present?}
+    R[Request missing details]
+    U[Update queue entry]
+    T{Access request?}
+    A[Send to service owner]
+    W{Event while awaiting owner?}
+    Q{Two working days without reply?}
+    P{Event after follow-up?}
+    AP[Record owner approval]
+    RJ[Record rejection and notify requester]
+    F[Fulfill request]
+    CF([Record fulfilled outcome and closure time])
+    CR([Record rejected outcome and closure time])
+    CC([Record cancelled outcome and closure time])
+  end
+  subgraph owner["Service owner"]
+    O{Approve access?}
+  end
+  subgraph lead["Service lead"]
+    H[Follow up on pending decision]
+  end
+  S --> I --> C
+  C -- No --> R --> M --> U --> C
+  C -- Yes --> T
+  T -- No --> F
+  T -- Yes --> A --> W
+  W -- Owner responds --> O
+  W -- Request withdrawn --> CC
+  W -- No reply yet --> Q
+  Q -- No --> W
+  Q -- Yes --> H --> P
+  P -- Owner responds --> O
+  P -- Request withdrawn --> CC
+  P -- Still pending --> P
+  O -- Yes --> AP --> F --> CF
+  O -- No --> RJ --> CR
+
+Verified course plan date: 2026-11-04

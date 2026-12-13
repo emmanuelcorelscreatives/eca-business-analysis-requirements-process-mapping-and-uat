@@ -1,0 +1,28 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 25: Challenge and review: Requirements and acceptance criteria
+Resource: Catalogue_Entry_Correction_Checklist
+Purpose: Supports a repeatable review of ownership, rationale, measurable acceptance, evidence, and correction status.
+
+CATALOGUE ENTRY CORRECTION CHECKLIST
+
+1. Select one challenged requirement entry.
+2. Preserve its original version before making corrections.
+3. Confirm that the priority has supporting evidence.
+4. Confirm that the rationale has supporting evidence.
+5. Check the Owner field for one accountable role.
+6. Do not treat the process performer as the requirement owner unless a supplied decision confirms that ownership.
+7. Check whether the acceptance criterion identifies the eligible records or events.
+8. Check whether it names an observable success event.
+9. Check whether it contains an agreed threshold or exact expected outcome.
+10. Check whether it includes a time limit or reporting period when timing affects acceptance.
+11. Compare the stated criterion with at least one observed result.
+12. Use "Cannot determine" when the criterion cannot support a repeatable Pass or Fail result.
+13. Record a decision question for every missing owner, event, threshold, or period.
+14. Keep the catalogue status as "Decision required" while an essential decision remains open.
+15. Revise only values supported by the supplied evidence or authorized decision.
+16. Add the decision identifier to the Source field.
+17. Retain unaffected priority, rationale, and scope values.
+18. Record what changed, why it changed, and what was retained in Review Notes.
+19. Repeat the expected-versus-observed check using the corrected criterion.
+20. Mark the entry "Ready for review" only when it has one accountable owner, a supported rationale, measurable acceptance criteria, and traceable sources.
+
+Verified course plan date: 2026-11-04

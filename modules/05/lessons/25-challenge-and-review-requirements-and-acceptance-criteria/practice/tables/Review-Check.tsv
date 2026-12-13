@@ -1,0 +1,4 @@
+Check	Expected	Observed	Result
+Owner	One confirmed accountable role	Operations / Product?	Fail
+Acceptance	Observable event, eligible population, threshold, and applicable period	Requests are handled quickly.	Fail
+Evidence	Exact values supported by a supplied statement or authorized decision	No owner or measure is agreed in CI-01 to CI-03	Decision required

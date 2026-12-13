@@ -1,0 +1,30 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 7: Challenge and review: Change context and stakeholder plan
+Resource: change_review.txt
+Purpose: Completed demonstration artifact for comparison after the learner attempts the exercise.
+
+Change brief
+Problem: Avoidable rerouting may occur when service requests enter the support queue.
+Desired outcome: Investigate how to reduce avoidable rerouting at intake.
+In scope: request receipt, completeness check, and routing decision.
+Out of scope: fulfilment and any launch decision.
+Decision purpose: authorize or decline a scoped investigation of service-request intake.
+Approver for this brief: Maya Patel, business sponsor.
+Approval status: pending; no approval recorded.
+
+Stakeholder engagement plan
+Jordan Lee, operations lead: review the intake description and operational risks; record feedback before the approval request.
+Maya Patel, business sponsor: receive the brief and Jordan's review; approve or decline the scoped investigation brief.
+Sequence: request Jordan's review, record it, then request Maya's decision.
+
+Verification record
+Expected: Maya approves the change brief for a scoped investigation; Jordan reviews the operational description and risks.
+Observed: Jordan requests both signatures on the intake plan.
+Gap: Does intake plan mean this investigation brief or a separate later decision?
+Question to Maya and Jordan: For the change brief that authorizes a scoped investigation of service-request intake, who approves or declines that brief? Is Jordan's requested sign-off for this brief or for a separate later decision?
+Clarification status: resolved for this brief by both simulated replies; approval of the brief remains pending.
+Evidence: simulated written replies from Maya Patel and Jordan Lee in scenario_input.txt.
+Result: Maya approves or declines this brief; Jordan reviews the operational description and risks.
+Correction rationale: intake plan blurred this investigation decision with a separate later operational decision.
+Check: brief and plan name Maya for this decision; both leave approval pending.
+
+Verified course plan date: 2026-11-04

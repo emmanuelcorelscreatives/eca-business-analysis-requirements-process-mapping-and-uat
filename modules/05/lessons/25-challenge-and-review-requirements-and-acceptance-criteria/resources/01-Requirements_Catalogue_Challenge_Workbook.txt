@@ -1,0 +1,64 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 25: Challenge and review: Requirements and acceptance criteria
+Resource: Requirements_Catalogue_Challenge_Workbook
+Purpose: Provides the complete demonstration evidence, corrected catalogue entry, expected-versus-observed check, and independent practice challenge.
+
+[Sheet: Catalogue - Before]
+Requirement ID | Priority | Requirement | Owner | Rationale | Acceptance Criteria | Status | Source | Review Notes
+REQ-015 | Must | The portal shall record a service-request category selected from the approved category list. | Digital Service Owner | Support consistent routing and reporting. | 100% of submitted requests contain one category from the approved category list. | Ready for review | W-02 | Reviewed against approved category list.
+REQ-016 | Should | The portal shall send the requester a submission confirmation. | Digital Service Owner | Give requesters evidence that submission succeeded. | For at least 98% of successful submissions, a confirmation is sent within 2 minutes. | Ready for review | W-03 | Timing target confirmed.
+REQ-017 | Must | The service desk shall handle Priority 1 requests fast. | Operations / Product? | Reduce customer waiting and prevent missed urgent requests. | Requests are handled quickly. | Draft | W-04 |
+
+[Sheet: Review Check]
+Check | Expected | Observed | Result
+Owner | One confirmed accountable role | Operations / Product? | Fail
+Acceptance | Observable event, eligible population, threshold, and applicable period | Requests are handled quickly. | Fail
+Evidence | Exact values supported by a supplied statement or authorized decision | No owner or measure is agreed in CI-01 to CI-03 | Decision required
+
+[Sheet: Conflict Input]
+Input ID | Source | Statement
+CI-01 | Customer Support Manager | Priority 1 requests need fast handling.
+CI-02 | Product Manager | Urgent requests should be handled as fast as possible.
+CI-03 | Workshop note | Service Operations monitors the queue. Product manages the portal backlog.
+
+[Sheet: Expected vs Observed - Before]
+Case | Expected | Observed | Outcome
+EV-01 | Requests are handled quickly. | SR-1042 submitted 09:00; acknowledged 09:12. | Cannot determine
+EV-02 | Requests are handled quickly. | SR-1043 submitted 09:00; acknowledged 09:28. | Cannot determine
+
+[Sheet: Decision Log - Open]
+Decision ID | Requirement ID | Decision Questions | Status | Decision Maker | Decision Date | Decision
+D-025 | REQ-017 | Which role owns REQ-017 and approves changes to it? For which requests, which event marks success, what threshold applies, and over what reporting period? | Open | | |
+
+[Sheet: Decision Log - Decided]
+Decision ID | Requirement ID | Decision Questions | Status | Decision Maker | Decision Date | Decision
+D-025 | REQ-017 | Which role owns REQ-017 and approves changes to it? For which requests, which event marks success, what threshold applies, and over what reporting period? | Decided | Head of Service Operations | 2026-10-29 | Service Operations Manager owns REQ-017. For each calendar month, at least 90% of Priority 1 service requests submitted during support hours must be acknowledged by the Service Desk within 15 minutes of submission.
+
+[Sheet: Catalogue - Corrected]
+Requirement ID | Priority | Requirement | Owner | Rationale | Acceptance Criteria | Status | Source | Review Notes
+REQ-017 | Must | The Service Desk shall acknowledge Priority 1 service requests submitted during support hours. | Service Operations Manager | Reduce customer waiting and prevent missed urgent requests. | In each calendar month, at least 90% of Priority 1 service requests submitted during support hours are acknowledged by the Service Desk within 15 minutes of submission. | Ready for review | W-04; D-025 | Clarified accountable owner and replaced unmeasurable speed wording using D-025; priority and rationale retained.
+
+[Sheet: Expected vs Observed - After]
+Period | Eligible requests | Acknowledged within 15 minutes | Observed | Expected | Outcome
+2026-09 | 40 | 34 | =C2/B2 | 90% | =IF(D2>=E2,"Pass","Fail")
+2026-10 | 40 | 37 | =C3/B3 | 90% | =IF(D3>=E3,"Pass","Fail")
+
+[Sheet: Unsupported Edits]
+Field | Unsupported Edit | Reason to Reject
+Owner | Service Desk | Performer is not confirmed as requirement owner
+Acceptance Criteria | 100% within 10 minutes | No supplied decision supports this target
+Priority | Should | The challenge does not change the agreed priority
+Rationale | Reduce staffing by 20% | No supplied evidence supports this benefit
+
+[Sheet: Independent Challenge]
+Requirement ID | Priority | Requirement | Owner | Rationale | Acceptance Criteria | Status | Source | Review Notes
+REQ-201 | Must | The portal shall display a submission reference after a successful request. | Portal Team / Service Operations? | Allow requesters to quote a reference in follow-up. | A reference appears promptly. | Challenge | E-201 |
+REQ-202 | Must | The portal shall prevent submission when no contact method is provided. | | Prevent records that the Service Desk cannot follow up. | Requests without contact details are stopped. | Challenge | E-202 |
+REQ-203 | Should | The portal shall send a cancellation notice to the requester. | Digital Service Owner | | For at least 98% of completed cancellations, a notice is sent to the requester within 2 minutes. | Challenge | E-203 |
+
+[Sheet: Independent Evidence]
+Evidence ID | Authorized Source | Supplied Decision
+E-201 | Digital Governance Decision | The Digital Service Owner owns REQ-201. For at least 95% of successful submissions, the submission reference must be displayed within 5 seconds after the portal accepts the request.
+E-202 | Service Operations Decision | The Service Operations Manager owns REQ-202. For 100% of submission attempts with no email address or telephone number, the portal must display the message "Enter an email address or telephone number" and must not create a request record. The rule prevents records that the Service Desk cannot follow up.
+E-203 | Product Review Decision | The existing owner and acceptance criterion are approved. The rationale is "Give requesters evidence that their cancellation was completed."
+
+Verified course plan date: 2026-11-04

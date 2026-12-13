@@ -1,0 +1,5 @@
+Field	Unsupported Edit	Reason to Reject
+Owner	Service Desk	Performer is not confirmed as requirement owner
+Acceptance Criteria	100% within 10 minutes	No supplied decision supports this target
+Priority	Should	The challenge does not change the agreed priority
+Rationale	Reduce staffing by 20%	No supplied evidence supports this benefit

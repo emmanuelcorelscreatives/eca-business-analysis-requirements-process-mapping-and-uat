@@ -1,0 +1,55 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 36: Guided build: Traceability and change control
+Resource: Service-request baseline revision practice pack
+Purpose: Provide the practice inputs and a complete set of entries to reproduce and check the B1-to-B2 revision.
+
+PRACTICE CASE — These roles, dates, decisions, and IDs belong to this exercise.
+
+EARLIER REVIEWED BASELINE: Service requests - B1; reviewed 2026-10-12.
+Objective O1: Handle and track service requests with recorded outcomes.
+Process P3: Send a high-impact request to the Service owner for approval.
+Process P4: Begin fulfilment after required approval.
+Requirement R1: Obtain Service owner approval for a high-impact request before P4.
+Requirement R2: Record each approval or rejection with actor, outcome, and time.
+Rule BR1: Only the Service owner may approve a high-impact request.
+Data D1, status allowed values: Submitted; Awaiting approval; Approved; Rejected; In fulfilment; Closed.
+Planned journeys T1: High-impact request approved before fulfilment. T2: High-impact request rejected without fulfilment.
+
+INTAKE — Retain these words in the earlier baseline record and its working copy.
+I01 | Team lead | B1 | Open on receipt | For an urgent high-impact request, I can approve it.
+I02 | Requester | B1 | Open on receipt | Allow the requester to cancel before fulfilment starts.
+
+DECISIONS — Exercise decision records, not real-world approvals.
+C01 | Input I01 | Options: team lead approves urgent requests; Service owner remains sole approver; separate urgent approval route | Authority: Service owner, process decision | Date: 2026-10-14 | Selected: Service owner approves high-impact requests, including urgent ones; team lead may flag urgency but cannot approve | Affected: P3, R1, R2, BR1, T1, T2.
+C02 | Input I02 | Options: exclude cancellation; allow requester cancellation before P4 begins | Authority: Sponsor, scope decision | Date: 2026-10-16 | Selected: accept requester cancellation before P4 begins; refuse it once P4 begins | Affected: P6, R2, R3, BR2, D1, T3, T4.
+
+REVISED PROCESS — B2
+P3 | High-impact requests, including urgent ones, go to the Service owner for approval; the team lead may flag urgency, not approve | C01.
+P4 | Fulfilment begins after the required approval | C01.
+P6 | Before P4 begins, an accepted requester cancellation changes the request to Cancelled; once P4 begins, cancellation is refused | C02.
+
+REVISED REQUIREMENTS, RULES, AND DATA — B2
+R1 | Every high-impact request, including an urgent one, requires Service owner approval before P4 | C01.
+R2 | Record every accepted approval, rejection, or cancellation with its actor, outcome, and time | C01, C02.
+R3 | Permit the requester to cancel before fulfilment begins and change the request to Cancelled | C02.
+BR1 | Only the Service owner may approve a high-impact request; an urgent flag does not give the team lead approval authority | C01.
+BR2 | Accept requester cancellation before P4 starts; refuse cancellation once P4 starts | C02.
+D1 | Status allowed values: Submitted; Awaiting approval; Approved; Rejected; In fulfilment; Closed; Cancelled | C02.
+
+TRACE — Columns: Objective | Process | Requirement | Rule | Data | Planned test | Decision.
+O1 | P3 | R1 | BR1 | D1 | T1 | C01
+O1 | P3 | R1 | BR1 | D1 | T2 | C01
+O1 | P3 | R2 | BR1 | D1 | T1 | C01
+O1 | P3 | R2 | BR1 | D1 | T2 | C01
+O1 | P6 | R3 | BR2 | D1 | T3 | C02
+O1 | P6 | R3 | BR2 | D1 | T4 | C02
+O1 | P6 | R2 | BR2 | D1 | T3 | C02
+T3: Planned cancellation before P4 starts. T4: Planned attempt to cancel after P4 starts. These are test references, not execution results.
+
+BASELINE AND HANDOFF
+Stage condition: High-impact approval remains with the Service owner; requester cancellation ends when fulfilment begins; approval, rejection, and accepted cancellation remain traceable.
+Earlier reviewed baseline: Service requests - B1, 2026-10-12; retain unchanged.
+Accepted exercise baseline: B2 accepted - 2026-10-16; decisions C01 and C02; retain intake I01 and I02.
+Version selected for UAT: B2 accepted - 2026-10-16. Planned journey references: T1, T2, T3, T4.
+Comparison before acceptance: Check the condition against both decisions, every affected process step, requirement, rule and data value, and every applicable Trace row. A missing or contradictory entry leaves B2 in working status.
+
+Verified course plan date: 2026-11-04

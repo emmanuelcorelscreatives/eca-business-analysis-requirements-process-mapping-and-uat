@@ -1,0 +1,26 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 27: Business rules
+Resource: Business-rule practice worksheet
+Purpose: Practice turning a short service-request policy into validation, eligibility, and calculation rules with expected outcomes.
+
+Example policy
+P1. Requester status is Active or Inactive. Category is Standard or Urgent.
+P2. Estimated effort is a whole number of hours from 1 through 40, inclusive. Affected locations is a whole number from 1 through 6, inclusive.
+P3. A request qualifies only when status is Active, category is Standard, and estimated effort is at most 8 hours.
+P4. A qualified request receives a planning allowance of 2 hours plus 0.5 hour per affected location, capped at 4 hours.
+P5. Missing or invalid inputs require correction before a decision. Identify every invalid field.
+
+Rule register columns: Rule ID | Kind | When | Then | Policy line.
+V1 | Validation | Status missing or outside Active and Inactive | Needs correction; identify status | P1, P5.
+V2 | Validation | Category missing or outside Standard and Urgent | Needs correction; identify category | P1, P5.
+V3 | Validation | Effort missing, fractional, below 1, or above 40 | Needs correction; identify effort | P2, P5.
+V4 | Validation | Locations missing, fractional, below 1, or above 6 | Needs correction; identify locations | P2, P5.
+V5 | Validation outcome | Any validation fails | Needs correction; list every invalid field; no eligibility decision or allowance | P5.
+B1 | Eligibility | All inputs valid; Active; Standard; effort at most 8 | Eligible | P3.
+B2 | Eligibility | All inputs valid; at least one B1 condition false | Not eligible; no allowance | P3.
+C1 | Calculation | Eligible | Allowance in hours is the smaller of 2 + (0.5 × locations) and 4 | P4.
+
+Practice records to evaluate: Active, Standard, 8 hours, 1 location; Active, Standard, 8 hours, 6 locations; Active, Standard, 9 hours, 1 location; Inactive, Standard, 8 hours, 1 location; Active, Standard, 8 hours, 0 locations; blank status, Standard, 9 hours, 7 locations. For each, record the decision, allowance if any, and every field needing correction.
+
+Background reading on creating and editing a Google Sheets spreadsheet and naming sheets: ([support.google.com](https://support.google.com/docs/answer/6000292?hl=en-GI&utm_source=openai)). Background reading on testable business rules and explicit decision conditions and outcomes: ([iiba.org](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/?utm_source=openai)).
+
+Verified course plan date: 2026-11-04

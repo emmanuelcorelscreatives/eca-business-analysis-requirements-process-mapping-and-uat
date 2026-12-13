@@ -1,0 +1,16 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 47: Handover
+Resource: Handover check
+Purpose: A short reviewer-route and revision-control check for a completed analysis pack.
+
+Start-here guide: Is there one obvious entry file that names the reference version and its status?
+Baseline: Is the working deliverable in a labelled, retained version folder?
+Evidence: Does each cited evidence number lead to one identifiable, shareable item or a permitted source reference?
+Decisions: Are open decisions visibly open, with an owner and no unapproved rule presented as agreed?
+Access: Can an intended reviewer open the guide and every shareable file it names using their own access?
+Confidentiality: Have private values and credentials been kept out of the shared pack?
+Ownership: Are the pack custodian and business decision owner named separately?
+Revision: Do instructions say how to propose, review, date, and record a change without overwriting the reference copy?
+Recovery: Is the retained reference copy identifiable, and does the guide say how to return to it?
+Handover: Are setup needs, open issues, and the next reasonable improvement recorded?
+
+Verified course plan date: 2026-11-04

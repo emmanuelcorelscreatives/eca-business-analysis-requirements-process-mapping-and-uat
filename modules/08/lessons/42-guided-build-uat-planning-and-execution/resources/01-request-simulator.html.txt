@@ -1,0 +1,77 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 42: Guided build: UAT planning and execution
+Resource: request-simulator.html
+Purpose: Save this complete source with the .html filename and open it locally in Chrome for the exercise. It is a deterministic, simulated service-request application, not a live service.
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service request simulator</title>
+<style>
+ body { font: 17px/1.5 Arial, sans-serif; max-width: 760px; margin: 28px auto; padding: 0 18px; color: #202124; }
+ label { display: block; margin: 15px 0 5px; }
+ select, textarea, button { font: inherit; }
+ select, textarea { box-sizing: border-box; width: 100%; padding: 8px; }
+ textarea { min-height: 75px; }
+ .check { display: flex; align-items: center; gap: 8px; }
+ .check input { width: 19px; height: 19px; }
+ button { margin: 16px 8px 0 0; padding: 8px 13px; }
+ pre { white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid #777; padding: 14px; font: 16px/1.5 Arial, sans-serif; }
+ @media print { body { max-width: none; margin: 10mm; } button { display: none; } }
+</style>
+</head>
+<body>
+<h1>Service request simulator</h1>
+<p>Build: sim-1.0<br>Environment: local browser simulation</p>
+<form id="requestForm">
+<label for="requestType">Request type</label>
+<select id="requestType"><option>Access</option><option>Equipment</option></select>
+<label for="reason">Business reason</label>
+<textarea id="reason"></textarea>
+<label for="priority">Priority</label>
+<select id="priority"><option>Normal</option><option>Urgent</option></select>
+<label class="check" for="approval"><input id="approval" type="checkbox">Manager approval</label>
+<button type="submit">Submit request</button>
+<button id="resetCase" type="button">Reset case</button>
+</form>
+<h2>Evidence snapshot</h2>
+<pre id="snapshot">No submission yet.</pre>
+<script>
+const form = document.getElementById('requestForm');
+const snapshot = document.getElementById('snapshot');
+form.addEventListener('submit', function (event) {
+  event.preventDefault();
+  const type = document.getElementById('requestType').value;
+  const reason = document.getElementById('reason').value.trim();
+  const priority = document.getElementById('priority').value;
+  const approval = document.getElementById('approval').checked;
+  let status;
+  let message;
+  if (!reason) {
+    status = 'Rejected';
+    message = 'Business reason is required.';
+  } else {
+    status = 'Accepted';
+    message = 'Request queued for processing.';
+  }
+  snapshot.textContent = [
+    'Build: sim-1.0',
+    'Environment: local browser simulation',
+    'Request type: ' + type,
+    'Business reason: ' + (reason || '[blank]'),
+    'Priority: ' + priority,
+    'Manager approval: ' + (approval ? 'Yes' : 'No'),
+    'Observed status: ' + status,
+    'Observed message: ' + message
+  ].join('\n');
+});
+document.getElementById('resetCase').addEventListener('click', function () {
+  form.reset();
+  snapshot.textContent = 'No submission yet.';
+});
+</script>
+</body>
+</html>
+
+Verified course plan date: 2026-11-04

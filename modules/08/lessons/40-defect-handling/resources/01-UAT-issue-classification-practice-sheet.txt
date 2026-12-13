@@ -1,0 +1,34 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 40: Defect handling
+Resource: UAT issue-classification practice sheet
+Purpose: Provide the complete practice case and a reusable observation-to-baseline check.
+
+Practice case — agreed baseline
+R-12: After a valid submission, assign a unique request ID, set status to New, and display confirmation containing the ID.
+R-13: Send a confirmation email to the requester after valid submission.
+R-14: Notify the request owner promptly after valid submission.
+
+Practice observations
+1. TC-12 uses category Access and description Badge stopped working. Confirmation displays ID SR-1042. The detail view for SR-1042 shows status Closed. A single displayed ID does not establish uniqueness.
+2. The confirmation email is received. A participant requests a text message as an additional channel.
+3. The request owner receives a notification the next business day. A tester reports that the notification was late.
+
+Worked classifications
+ISS-01 — Defect. R-12 explicitly requires status New; the recorded detail view shows Closed. Record the steps, expected and actual status, and the confirmation and detail evidence from a live run.
+ISS-02 — Enhancement. R-13 requires email, not a text message. Record the additional request without failing R-13.
+ISS-03 — Unclear requirement. R-14 does not define promptly. Record the observed timing and ask for the allowed interval, starting event, and whether business or elapsed time applies.
+
+Reusable issue entry
+Issue ID and short title:
+Agreed requirement and test-case reference:
+Application version, environment, time, and account or role:
+Test data and repeatable steps:
+Expected result from the agreed wording:
+Actual observed result:
+Evidence captured:
+Classification — defect, enhancement, or unclear requirement:
+Reason for classification:
+Decision needed, if the wording does not settle the comparison:
+
+Check before assigning a category: Did I separate a recorded result from a requested addition? Can I point to the exact agreed wording? Can someone repeat the observation without relying on my interpretation?
+
+Verified course plan date: 2026-11-04

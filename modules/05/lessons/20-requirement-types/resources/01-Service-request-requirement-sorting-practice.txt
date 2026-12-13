@@ -1,0 +1,38 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 20: Requirement types
+Resource: Service-request requirement sorting practice
+Purpose: Let you repeat the four-type classification exercise and check the reasoning.
+
+Practice scenario: A service team is moving from an old request tracker to a new request service. For each need, record Business, Functional, Quality, or Transition and a brief reason. If a line clearly expresses two types, record both.
+
+1. Reduce the share of service requests returned for missing information.
+2. Allow requesters to submit service requests online.
+3. Show requesters which required fields are missing before submission.
+4. Keep the request service available during service hours.
+5. A request page must open within three seconds under normal use.
+6. Import open requests from the old tracker before launch.
+7. Train service agents on the new workflow before launch.
+8. Only assigned reviewers may open confidential attachments.
+9. Protect confidential attachments from unauthorized access.
+10. Let staff view requests imported from the old tracker.
+11. Reduce returned requests by warning requesters about missing fields.
+12. Import open requests before launch and let agents search them after launch.
+13. Reduce time spent searching for a request.
+14. Show staff a searchable list of requests.
+
+Answer key
+1. Business — desired outcome.
+2. Functional — submission behavior.
+3. Functional — missing-field warning behavior.
+4. Quality — availability.
+5. Quality — speed.
+6. Transition — move existing work during changeover.
+7. Transition — prepare staff for changeover.
+8. Functional — permission to perform a specific action.
+9. Quality — security property.
+10. Functional — viewing behavior in the new service.
+11. Business + Functional — desired outcome and warning behavior.
+12. Transition + Functional — changeover import and continuing search behavior.
+13. Business — desired outcome.
+14. Functional — search behavior.
+
+Verified course plan date: 2026-11-04

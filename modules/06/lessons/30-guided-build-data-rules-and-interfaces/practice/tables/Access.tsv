@@ -1,0 +1,5 @@
+Role	Permitted action	Record data available	Boundary
+Employee	Submit; read own confirmation and own saved requests	Own requestId; employeeCode; site; item; reason; quantity; status	Identity comes from signed-in profile; no access to other employees' requests.
+Service desk	Read submitted records for review	requestId; employeeCode; site; item; reason; quantity; status	Review role only in this example; no broader access implied.
+Stock coordinator	Read saved requests in stock queue	requestId; site; item; quantity; status	No employeeCode or reason in stock queue.
+Analysis workbook collaborators	Read or edit this specification only if explicitly granted access	Specification and fictional example codes	Spreadsheet sharing does not enforce the proposed service's record-access rules.

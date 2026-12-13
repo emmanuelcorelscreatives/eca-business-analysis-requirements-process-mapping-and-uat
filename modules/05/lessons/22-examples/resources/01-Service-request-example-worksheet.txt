@@ -1,0 +1,35 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 22: Examples
+Resource: Service-request example worksheet
+Purpose: Provide the completed practice examples and a reusable structure for creating positive, negative, and unresolved boundary examples.
+
+PRACTICE CONTEXT
+Equipment and Facilities are selectable categories in this practice form.
+
+REQUIREMENT R-EX1
+When a requester submits a service request with a summary and a selected service category, the service accepts it and records a submitted request. If either item is absent, the service prevents submission, records no submitted request, and indicates each missing item.
+
+COMPLETED EXAMPLES
+ID | Summary | Category | Action | Expected outcome
+P1 | Printer jams on floor 2 | Equipment | Submit | Submitted request recorded
+N1 | [empty] | Equipment | Submit | No submitted request recorded; summary indicated as missing
+N2 | Printer jams on floor 2 | [none selected] | Submit | No submitted request recorded; category indicated as missing
+N3 | [empty] | [none selected] | Submit | No submitted request recorded; summary and category indicated as missing
+P2 | Ceiling leak in room 4 | Facilities | Submit | Submitted request recorded
+B1 | [spaces only] | Equipment | Submit | Expected outcome unresolved
+
+Decision needed: Does a summary made only of spaces count as present?
+
+REUSABLE WORKSHEET
+Requirement: 
+Practice context or agreed choices: 
+ID | Input or starting condition | Action | Expected outcome
+P1 |  |  | 
+N1 |  |  | 
+N2 |  |  | 
+B1 |  |  | Expected outcome unresolved
+Decision needed: 
+
+REVIEW CHECK
+For each positive example, identify the conditions that permit the action. For each negative example, identify the condition that prevents it and state both what must happen and what must not happen. If the requirement does not determine an outcome, record a question instead of guessing.
+
+Verified course plan date: 2026-11-04

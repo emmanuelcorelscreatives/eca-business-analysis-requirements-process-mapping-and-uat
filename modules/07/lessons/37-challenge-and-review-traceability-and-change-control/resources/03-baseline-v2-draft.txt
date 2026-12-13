@@ -1,0 +1,25 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 37: Challenge and review: Traceability and change control
+Resource: baseline-v2-draft.txt
+Purpose: Faulty revised draft for the comparison and challenge.
+
+VERSION: 2
+STATUS: Draft; not approved
+CHANGE CARD: SC-12
+
+OBJECTIVE
+O-02: Handle urgent service requests promptly.
+
+PROCESS
+P-04: Obtain supervisor approval, then dispatch an urgent request.
+
+REQUIREMENT
+R-07: The request flow must allow an urgent request to be dispatched before supervisor notification.
+
+PLANNED TEST REFERENCE
+T-07: For an urgent request, check that dispatch can occur before supervisor notification and that notification follows dispatch.
+
+TRACE
+O-02 | P-04 | [missing requirement reference] | [missing test reference]
+
+
+Verified course plan date: 2026-11-04

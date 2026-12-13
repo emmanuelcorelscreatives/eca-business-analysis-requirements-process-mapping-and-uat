@@ -1,0 +1,24 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 5: Assumption log
+Resource: Service-request practice brief and assumption-log worksheet
+Purpose: Provide the example statements and a reusable, completed log for following the demonstration.
+
+PRACTICE BRIEF
+1. Staff send service requests to a shared inbox.
+2. Sponsor wants clearer request status.
+3. Support lead says every request needs director approval; no approval policy is attached. This statement is recorded in an interview note.
+4. Approved scope note: the existing service desk platform stays in the first release.
+5. No decision route for urgent requests is given.
+
+COMPLETED LOG
+ID | Type | Statement | Source | Check owner | Next check | Status
+F-01 | Fact | The practice brief says staff send service requests to a shared inbox. | Practice brief, item 1 | Support lead | Compare with the inbox during process observation | Recorded
+F-02 | Fact | The sponsor wants clearer request status. | Practice brief, item 2 | Sponsor | Ask what visibility means to the sponsor | Recorded
+Q-01 | Open question | Who authorizes urgent requests before work begins? | Practice brief, item 5 | Sponsor | Identify the decision owner and ask for the urgent-request route | Open
+A-01 | Assumption | Every service request needs director approval. | Interview note, statement 3 | Support lead | Obtain the approved approval policy and ask about exceptions | Open
+C-01 | Constraint | The existing service desk platform must remain in use for the first release. | Approved scope note, item 4 | Sponsor | Keep the approved scope note with the change material | Recorded
+
+BLANK ROW TO COPY
+ID | Type | Statement | Source | Check owner | Next check | Status
+____ | ____ | ____ | ____ | ____ | ____ | ____
+
+Verified course plan date: 2026-11-04

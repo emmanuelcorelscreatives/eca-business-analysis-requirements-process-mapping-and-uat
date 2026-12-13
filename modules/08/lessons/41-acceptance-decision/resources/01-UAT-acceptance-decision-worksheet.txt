@@ -1,0 +1,30 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 41: Acceptance decision
+Resource: UAT acceptance decision worksheet
+Purpose: Capture an evidence-linked recommendation and the authorized acceptance decision without confusing the two.
+
+Change and baseline: __________
+UAT cycle and test scope: __________
+Cases planned: ___  Run: ___  Passed: ___  Failed: ___  Blocked: ___  Not run: ___
+Check that the case counts reconcile: __________
+
+For each case, record:
+Case ID | Requirement ID | Result | Evidence location or reference | Issue ID if applicable
+________ | ________ | ________ | _____________________________ | ________
+
+For each unresolved issue, record:
+Issue ID | Linked requirement and case | Observed finding | Business impact | Proposed temporary measure and its limits | Owner
+________ | ___________________________ | ________________ | _______________ | _______________________________________ | ______
+
+Recommendation and reason: ______________________________________________
+Conditions for reconsideration, if acceptance is withheld: __________________
+If conditional acceptance is proposed: defined scope, residual risk, agreed conditions, owners and due dates: ______________________________________________
+Authorized decision-maker and role: ________________________________________
+Recorded decision (accept / accept with conditions / withhold / pending): _____
+Decision rationale and stated limits: ______________________________________
+Decision date: __________  Decision evidence or approval-record location: _____
+Follow-up owners and actions: ______________________________________________
+Review trigger and evidence needed: ________________________________________
+
+Before circulating, check that every failure, blocked case, and unrun case is represented; each finding links back to a requirement and case; any stated condition has an owner; and a recommendation is not presented as an approval.
+
+Verified course plan date: 2026-11-04

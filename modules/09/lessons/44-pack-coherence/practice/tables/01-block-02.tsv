@@ -1,0 +1,6 @@
+Field	Statement
+Name	Equipment service request
+Outcome	Track an employee request for one equipment item from submission through Service Manager decision.
+Scope	Employee may cancel a Submitted request before the manager decides.
+Outside scope	Fulfilment and post-decision cancellation.
+Source	S-01; S-03

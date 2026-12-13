@@ -1,0 +1,6 @@
+E-02 | Fictional training record excerpt
+Context: Example returned-request record supplied for this exercise.
+Status: Returned to requester.
+Reason: Missing location.
+Sharing note: No person name, address, or request identifier is included.
+Use: Illustrates a returned request; it does not establish how often this occurs.

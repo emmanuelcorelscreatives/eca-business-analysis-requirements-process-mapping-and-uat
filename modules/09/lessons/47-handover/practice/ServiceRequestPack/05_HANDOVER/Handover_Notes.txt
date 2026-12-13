@@ -1,0 +1,8 @@
+Handover notes | Training example
+Setup: A file browser and an application that reads plain-text .txt files are sufficient to read this example. Keep the pack in an approved shared location.
+Ownership: Analyst is the pack custodian and maintains filenames, references, and the entry guide. Service Owner resolves business decision D-01.
+Access: Give intended reviewers reading access to the whole shared pack. Reserve editing access for the agreed custodian. Confirm an intended reviewer can open 00_START_HERE.txt and each referenced file from their own account.
+Open issue: D-01, duplicate-request escalation ownership, remains open. Do not describe an escalation rule as agreed while it remains open.
+Next reasonable improvement: Obtain and record the Service Owner's decision on D-01; then assess the affected analysis and revise through 04_CHANGE\Revision_Guide.txt.
+Source access: If an original source must remain restricted, identify its approved access owner without copying restricted values into this pack.
+Before sharing: Check for confidential values, private identifiers, inaccessible file references, and a start-here guide pointing to the wrong version.

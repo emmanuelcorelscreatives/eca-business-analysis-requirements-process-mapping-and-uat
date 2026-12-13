@@ -1,0 +1,3 @@
+Period	Eligible requests	Acknowledged within 15 minutes	Observed	Expected	Outcome
+2026-09	40	34	=C2/B2	90%	=IF(D2>=E2,"Pass","Fail")
+2026-10	40	37	=C3/B3	90%	=IF(D3>=E3,"Pass","Fail")

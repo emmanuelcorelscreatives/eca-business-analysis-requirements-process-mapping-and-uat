@@ -1,0 +1,16 @@
+Item ID	Source wording
+O-01	Every service request has a recorded outcome
+O-02	Urgent requests reach duty-manager queue without routine approval queue
+P-01	Capture request
+P-02	Validate required fields
+P-03	Route urgent request
+P-04	Record decision
+R-01	Store submitted request
+R-02	Require category before submission
+R-03	Send urgent request to duty-manager queue
+R-04	Save approved or rejected decision
+R-05	Allow user-selected color theme; candidate
+T-01	Valid submission check
+T-02	Missing category check
+T-03	Urgent routing check
+T-04	Recorded decision check

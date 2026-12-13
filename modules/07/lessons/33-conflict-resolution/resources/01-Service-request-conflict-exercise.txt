@@ -1,0 +1,47 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 33: Conflict resolution
+Resource: Service-request conflict exercise
+Purpose: Provide the fictional inputs and a reusable conflict-record layout for practice.
+
+SCENARIO — SC-07, closure of service requests
+Draft RQ-14: An agent closes a request when a resolution is sent.
+Service Desk Lead: Allow agents to close when they send a resolution so completed work leaves the open queue.
+Service Quality Owner: Keep requests open until the requester confirms resolution so unresolved work is not treated as complete.
+Procedure P-04, closure step: Agent closes after sending a resolution.
+Sample record SR-1042: Resolution sent; requester later reported the issue unresolved.
+Decision authority: Operations Process Owner decides closure policy after consulting both roles.
+
+REUSABLE CONFLICT RECORD
+Conflict ID:
+Linked draft or process step:
+Decision question — what exact behavior or event must be decided?:
+Position A and its stakeholder:
+Stated reason A:
+Position B and its stakeholder:
+Stated reason B:
+Evidence and where to find it:
+What the evidence cannot establish:
+Named decision owner and required consultation:
+Decision requested, including unresolved exceptions:
+Status:
+Interim treatment of the draft:
+Decision record — actual decision, owner, rationale, date, approval evidence:
+Follow-up:
+
+MODEL STATUS FOR SC-07
+Conflict ID: CF-01
+Linked draft: RQ-14, closure step
+Decision question: Does sending a resolution permit closure, or must requester confirmation come first?
+Position A: Service Desk Lead asks to close when resolution is sent.
+Stated reason A: Move completed work out of the open queue.
+Position B: Service Quality Owner asks to wait for requester confirmation.
+Stated reason B: Avoid treating unresolved work as complete.
+Evidence: P-04 documents send-and-close; SR-1042 shows a later unresolved reply.
+Limit: One record does not establish frequency; the procedure does not settle future policy.
+Decision owner: Operations Process Owner; consult both roles.
+Decision requested: Choose the closure trigger and define no-response and disputed-resolution handling.
+Status: Open - awaiting decision.
+Interim treatment: RQ-14 remains draft; no closure trigger approved.
+Decision record: Pending actual owner response, rationale, date, and approval evidence.
+Follow-up: Send the neutral question and evidence to the owner; request a recorded response.
+
+Verified course plan date: 2026-11-04

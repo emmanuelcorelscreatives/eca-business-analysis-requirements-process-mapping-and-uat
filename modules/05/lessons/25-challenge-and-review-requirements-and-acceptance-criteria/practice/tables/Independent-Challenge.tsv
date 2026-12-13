@@ -1,0 +1,4 @@
+Requirement ID	Priority	Requirement	Owner	Rationale	Acceptance Criteria	Status	Source	Review Notes
+REQ-201	Must	The portal shall display a submission reference after a successful request.	Portal Team / Service Operations?	Allow requesters to quote a reference in follow-up.	A reference appears promptly.	Challenge	E-201	
+REQ-202	Must	The portal shall prevent submission when no contact method is provided.		Prevent records that the Service Desk cannot follow up.	Requests without contact details are stopped.	Challenge	E-202	
+REQ-203	Should	The portal shall send a cancellation notice to the requester.	Digital Service Owner		For at least 98% of completed cancellations, a notice is sent to the requester within 2 minutes.	Challenge	E-203	

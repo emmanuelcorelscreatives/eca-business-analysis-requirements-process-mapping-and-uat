@@ -1,0 +1,14 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 48: Guided build: Capstone analysis review
+Resource: fixtures/primary.json
+Purpose: Valid, approved primary-path sample.
+
+{
+  "request_id": "SR-104",
+  "requester": "Sample Requester A",
+  "service": "Analytics Workspace",
+  "cost_center": "CC-042",
+  "owner_approval": true
+}
+
+
+Verified course plan date: 2026-11-04

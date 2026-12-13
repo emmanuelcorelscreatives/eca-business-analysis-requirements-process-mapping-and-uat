@@ -1,0 +1,4 @@
+Field or rule	Definition	Source
+request_id	Service request identifier	S-02
+status	Submitted | Approved | Rejected | Cancelled	S-03
+C-01	Cancel permitted only when status is Submitted; Approved and Rejected cannot cancel; successful cancellation sets status to Cancelled.	S-03

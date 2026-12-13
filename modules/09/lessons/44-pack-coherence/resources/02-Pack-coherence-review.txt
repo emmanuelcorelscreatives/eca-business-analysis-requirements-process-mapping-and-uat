@@ -1,0 +1,14 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 44: Pack coherence
+Resource: Pack coherence review
+Purpose: A repeatable review order for an analysis pack.
+
+1. Identify the source decision for each important term and rule.
+2. Compare the brief with current and future process steps; preserve historical wording in observed evidence.
+3. Check that future steps, requirements, data definitions, trace descriptions, and active test names use the agreed term.
+4. Compare each decision across the brief, future map, requirement, data rule, trace link, and test expectation.
+5. Keep recorded observations separate from expectations. Do not turn an edited test into a passed test without a run.
+6. Record each correction’s earlier wording, revised wording, affected location, supporting source, and remaining verification work.
+7. Search again, then read linked rows in context; a remaining match in a retained source may be correct.
+Google Sheets supports searching across selected sheets through Edit > Find and replace, and naming a workbook version through File > Version history > Name current version. ([support.google.com](https://support.google.com/docs/answer/9331279?hl=en&utm_source=openai))
+
+Verified course plan date: 2026-11-04

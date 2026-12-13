@@ -1,0 +1,35 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 19: Challenge and review: Future-state process design
+Resource: service-request-evidence.txt
+Purpose: Self-contained case evidence, original changed-flow input, and independent design exercise.
+
+SERVICE-REQUEST REVIEW CASE
+
+E1 — Change goal: Shorten the wait between receipt of a complete service request and assignment, while retaining review of safety concerns.
+E2 — Observed route: The service desk checks whether a submitted request is complete. It asks the requester for missing information. A coordinator assigns a complete request.
+E3 — Agreed future-flow note: A request form checks mandatory fields before submission. Missing information returns to the requester for completion. A complete request proceeds toward coordinator assignment. If a safety concern is flagged, the operations lead reviews it first. A cleared request proceeds to the coordinator; one not cleared returns to the requester with a reason.
+E4 — Changed draft for review: A proposed mandatory manager approval is inserted after a request passes the mandatory-field check. If the manager says no, the draft closes the request. If the manager says yes, the request proceeds to the safety-concern decision.
+
+CHANGED-DRAFT DIAGRAM TEXT
+In diagrams.net, use Arrange > Insert > Mermaid. Paste the lines below, choose Image, then Insert. Preserve this draft when saving a reviewed copy.
+
+flowchart LR
+ A["Requester submits request"] --> B{"Mandatory fields present?"}
+ B -- No --> C["Return to requester for completion"]
+ C --> A
+ B -- Yes --> X{"Manager approves every request?"}
+ X -- No --> Z["Close request"]
+ X -- Yes --> D{"Safety concern flagged?"}
+ D -- No --> F["Coordinator assigns"]
+ D -- Yes --> E["Operations lead reviews"]
+ E -- Cleared --> F
+ E -- Not cleared --> G["Return with reason"]
+
+EQUIPMENT-REPAIR INDEPENDENT CASE
+R1 — Change goal: Reduce follow-up for missing asset identifiers while preserving urgent-safety review.
+R2 — Observed route: An employee emails the help desk about equipment repair. If the asset identifier is missing, the help desk emails to request it. For a complete request, a technician arranges repair; an urgent safety issue goes to a safety officer first. The safety officer either clears the request for technician scheduling or returns it to the employee with a reason.
+R3 — Agreed change: The employee uses a request form that requires the asset identifier before submission. Missing information returns to the employee for completion. A complete ordinary request reaches the technician. A complete request marked as an urgent safety issue goes to the safety officer first; a cleared request reaches the technician, and one not cleared returns to the employee with a reason.
+R4 — Suggested draft change: Add a mandatory decision, 'Department director authorizes every repair?', before routing any complete request. A refusal would close the request.
+
+Your independent deliverables: preserve R4 as the changed input; draw a future-state flow from R1–R3; record a decision on R4; compare an incomplete request, a complete ordinary request, and a complete urgent-safety request against your map. For EVERY step added, removed, or changed from R2, write its reason and the relevant case entry. Do not treat R4 as an agreed rule solely because it appears in the suggested draft.
+
+Verified course plan date: 2026-11-04

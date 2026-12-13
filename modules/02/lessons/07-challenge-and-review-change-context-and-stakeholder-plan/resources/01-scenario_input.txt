@@ -1,0 +1,22 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 7: Challenge and review: Change context and stakeholder plan
+Resource: scenario_input.txt
+Purpose: Supplied original brief, changed stakeholder statement, and simulated written replies for the review exercise.
+
+Original change brief and engagement plan
+Problem: Avoidable rerouting may occur when service requests enter the support queue.
+Desired outcome: Investigate how to reduce avoidable rerouting at intake.
+Decision purpose: authorize or decline a scoped investigation of service-request intake; this is not a launch decision.
+In scope: request receipt, completeness check, and routing decision.
+Out of scope: fulfilment and any launch decision.
+Maya Patel, business sponsor: approve or decline this brief before investigation begins.
+Jordan Lee, operations lead: review the operational description and risks before Maya's decision.
+
+Changed stakeholder statement
+Jordan Lee: Both Maya and I need to sign off on the intake plan before it moves forward. Please send it to us for approval.
+
+Simulated written replies for this exercise
+Read only after drafting your clarification question.
+Maya Patel: I approve or decline the change brief for the scoped investigation. This brief does not authorize launch.
+Jordan Lee: At this stage I review the intake description and risks. My sign-off request concerns a separate later operational decision, not approval of this change brief.
+
+Verified course plan date: 2026-11-04

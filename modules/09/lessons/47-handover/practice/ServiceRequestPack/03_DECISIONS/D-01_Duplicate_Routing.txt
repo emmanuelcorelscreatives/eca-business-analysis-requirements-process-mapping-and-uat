@@ -1,0 +1,7 @@
+D-01 | Duplicate-request escalation ownership
+Question: Who owns escalation when a duplicate request is identified?
+Options for review: Service desk or operations team.
+Decision owner: Service Owner.
+Status: OPEN.
+Outcome and decision date: Not recorded while open.
+Baseline effect: Do not add a duplicate-escalation rule to v1.0. If a decision is recorded, assess its effect and use the revision guide.

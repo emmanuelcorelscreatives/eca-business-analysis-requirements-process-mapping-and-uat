@@ -1,0 +1,48 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 13: Challenge and review: Current-state investigation
+Resource: Service request current-state review data
+Purpose: Provide all practice inputs and completed demonstration entries for reproducing the evidence-linked correction in a spreadsheet.
+
+This is a constructed practice case. Create a Google Sheets file named Service request - current-state review. Use four tabs: Baseline, Return record, Route check, Revised map. P1 is the supplied ordinary-route procedure; E1–E9 are entries in the supplied SR-204 record.
+
+Baseline columns: Step | Owner | Action | Next | Evidence
+M1 | Requester | Submit request | M2 | P1
+M2 | Service desk | Log and route | M3 | P1
+M3 | Approver | Review request | M4 | P1
+M4 | Approver | Record approval | M5 | P1
+M5 | Service desk | Confirm closure | End | P1
+
+Return record columns: Event | Date | Time | Actor | Recorded action
+E1 | 2026-04-16 | 09:00 | Requester | Submitted SR-204
+E2 | 2026-04-16 | 09:06 | Service desk | Logged SR-204
+E3 | 2026-04-16 | 09:14 | Service desk | Sent to approver
+E4 | 2026-04-16 | 10:10 | Approver | Returned to service desk: cost center missing; desk received return
+E5 | 2026-04-16 | 10:22 | Service desk | Asked requester for cost center
+E6 | 2026-04-16 | 13:42 | Requester | Supplied cost center to service desk
+E7 | 2026-04-16 | 14:05 | Service desk | Updated SR-204 and resent to approver
+E8 | 2026-04-16 | 15:00 | Approver | Recorded approval
+E9 | 2026-04-16 | 15:18 | Service desk | Confirmed closure
+
+Route check columns: Checkpoint | Expected from baseline | Seen in SR-204 | Evidence
+1 | Review request | Review request | E3
+2 | Record approval | Return to service desk | E4
+3 | Confirm closure | Service desk asks requester | E5
+4 | — | Requester supplies cost center | E6
+5 | — | Service desk updates and resends | E7
+6 | — | Review request | E7
+7 | — | Record approval | E8
+8 | — | Confirm closure | E9
+
+Case measurements, each on 2026-04-16: return 10:10 to desk message 10:22 = 00:12; desk message 10:22 to requester reply 13:42 = 03:20; requester reply 13:42 to resubmission 14:05 = 00:23; return 10:10 to resubmission 14:05 = 03:55; submission 09:00 to closure 15:18 = 06:18. These are intervals for one request. P1 supplies no time target.
+
+Revised map columns: Step | Owner | Action | Next | Evidence
+M1 | Requester | Submit request | M2 | P1
+M2 | Service desk | Log and route | M3 | P1
+M3 | Approver | Review request | Approved → M8; returned for missing detail → M4 | E3, E4, E7
+M4 | Approver | Return request to service desk | M5 | E4
+M5 | Service desk | Ask requester for missing detail | M6 | E5
+M6 | Requester | Supply missing detail | M7 | E6
+M7 | Service desk | Update and resubmit | M3 | E7
+M8 | Approver | Record approval | M9 | E8
+M9 | Service desk | Confirm closure | End | E9
+
+Verified course plan date: 2026-11-04

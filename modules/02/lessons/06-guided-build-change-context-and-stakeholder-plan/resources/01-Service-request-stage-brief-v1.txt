@@ -1,0 +1,30 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 6: Guided build: Change context and stakeholder plan
+Resource: Service request stage brief v1
+Purpose: Unchanged practice input for the two-document build.
+
+SERVICE REQUEST STAGE BRIEF — VERSION 1
+Practice scenario: a fictional Service Operations team. This brief supplies the starting statements for the exercise; it does not report measured operational results.
+
+Business need and outcome
+The service desk reports repeated reassignment of some service requests and says reasons for handoffs are not always clear. The frequency, causes, and effects have not yet been established. Desired outcome: staff can identify the responsible team and understand why a request moved.
+
+Decision at this stage
+The organization needs a decision on whether to investigate its existing service-request process. No decision to buy or build a system, change an approval policy, or alter another service line is requested.
+
+Proposed investigation boundary
+Examine intake, assignment, handoffs, and closure within Service Operations. Possible information sources are the documented procedure, staff accounts, and redacted request records if access is approved.
+
+People and authority
+Lena Ortiz, Head of Service Operations: owns the service process and decides whether to authorize the investigation.
+Mateo Singh, Information Governance Lead: decides whether analysts may review redacted request records. His decision is needed before any record review and is separate from Lena’s authorization.
+Service desk agents: use the intake and assignment process; can describe day-to-day work.
+Team leads: oversee teams receiving requests; can describe handoff expectations.
+Records administrator: maintains the documented procedure and can explain available request records and their fields.
+
+Open questions
+Do all teams use the same intake route? How is the first team chosen? Why do requests move between teams, and who records the reason? What happens when a request cannot be assigned or is returned? How is closure recorded? Do records capture handoff reasons? Where do the procedure, staff descriptions, and permitted records agree or differ?
+
+Conditions and assumptions
+Neither named approval has been given in this brief. Do not review request records before Mateo decides. Do not assume staff accounts, the procedure, and records describe identical paths. Do not assume the system lacks a handoff-reason field merely because handoff reasons have been reported as unclear.
+
+Verified course plan date: 2026-11-04

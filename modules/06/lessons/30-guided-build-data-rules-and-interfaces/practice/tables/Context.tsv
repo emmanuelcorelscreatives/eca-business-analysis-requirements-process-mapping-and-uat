@@ -1,0 +1,6 @@
+Topic	Detail
+Specification version	v1.0
+Practice scenario	Internal employees request replacement desk lamps or monitor stands for the North or South site. The service desk reviews submitted requests; the stock coordinator prepares the item.
+Example signed-in employeeCode	E1042
+Collected input	Site; item; reason; quantity from the form; employeeCode from the signed-in profile. No attachment or free-text explanation.
+Practice condition	A valid input produces one saved request with status Submitted and a nonempty unique requestId, plus employee confirmation. An invalid input produces a field-specific error, no saved request, and no requestId.

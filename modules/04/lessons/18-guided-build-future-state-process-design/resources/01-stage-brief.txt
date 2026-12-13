@@ -1,0 +1,27 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 18: Guided build: Future-state process design
+Resource: stage-brief.txt
+Purpose: Supplies the worked service-request scenario and the condition against which to check the proposed map.
+
+SERVICE-REQUEST STAGE BRIEF
+
+Observed situation
+Requests arrive in scattered emails. Missing details cause repeat handoffs. Access requests go to a service owner, but approval decisions are not consistently kept with the request. Requests can wait without a clear follow-up. Declined and withdrawn requests do not always have a clear closure record.
+
+Agreed needs and constraints for this exercise
+N1. Maintain one queue entry for each request. Capture the requester, request type, service, and description.
+N2. Return requests with missing required details for completion; do not fulfill an incomplete request. Update the same queue entry when details arrive.
+N3. A service owner decides whether to approve an access request. Record the owner's approval before access fulfillment. The service desk does not approve access.
+N4. Notify the requester when the owner declines an access request; close it as rejected.
+N5. If the owner has not replied after two working days, a service lead follows up. The lead cannot approve in the owner's place.
+N6. If the requester withdraws while awaiting owner approval, close the request as cancelled.
+N7. At closure, record the outcome and closure time.
+C1. Complete non-access requests may continue to service-desk fulfillment without owner approval.
+C2. The queue is maintained by people. No automated checking, notification, or escalation has been agreed.
+
+Stage condition
+No incomplete request reaches fulfillment. No access request reaches fulfillment without a recorded owner approval. A decline and a withdrawal have distinct recorded endings. Follow-up does not grant approval. A request still unanswered after follow-up remains pending rather than being silently closed or approved.
+
+Open decisions
+Which details are required for each service type? How does the desk confirm that a withdrawal came from the requester? What should happen if the owner remains silent after the lead follows up?
+
+Verified course plan date: 2026-11-04

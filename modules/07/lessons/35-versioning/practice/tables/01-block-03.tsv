@@ -1,0 +1,3 @@
+Decision ID	Status	Authority	Decision date	Wording or decision	Reason	Record reference
+BASE-01	Accepted	Request process owner	2026-10-28	Accepted Requirements 1.0 and Process flow 1.0 for use.	Reviewed starting set for the exercise.	Example review note BASE-01
+DEC-02	Proposed			When a request is missing required information, the service desk returns it to the requester with a list of missing fields.	Earlier wording did not say what the requester receives.	Example decision note DEC-02

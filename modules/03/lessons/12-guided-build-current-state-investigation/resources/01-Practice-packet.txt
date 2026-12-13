@@ -1,0 +1,39 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 12: Guided build: Current-state investigation
+Resource: Practice packet
+Purpose: Self-contained fictional procedure and request records for the demonstrated current-state investigation.
+
+FICTIONAL PRACTICE PACKET — shared reporting-folder access requests
+All times are local to the same office. Entry IDs identify individual pieces of evidence.
+
+P1 — Access-request procedure, revision 2, issued 2026-09-14
+P1-1 Requester submits a portal request stating team, folder and manager.
+P1-2 Coordinator logs the request and checks those three fields. If any is missing, coordinator returns the request to the requester before routing it.
+P1-3 For a complete request, coordinator sends it to the folder owner. Owner approves or rejects. Coordinator tells the requester about a rejection and closes it.
+P1-4 After approval, the access team grants access and reports completion to the coordinator.
+P1-5 Coordinator notifies the requester of completed access and closes the request.
+
+R-2040 — manager field populated; approved
+R-2040-1 2026-09-21 09:00 Requester submitted portal request for shared reporting-folder access; team, folder and manager recorded.
+R-2040-2 2026-09-21 09:20 Coordinator logged request; 09:30 sent it to folder owner.
+R-2040-3 2026-09-21 11:00 Folder owner approved.
+R-2040-4 2026-09-22 10:00 Access team granted access and marked work complete for coordinator.
+R-2040-5 2026-09-22 11:00 Coordinator notified requester and closed request.
+
+R-2041 — manager field initially blank; returned and then approved
+R-2041-1 2026-09-22 09:00 Requester submitted portal request; manager field blank.
+R-2041-2 2026-09-22 09:40 Coordinator logged request; 10:00 sent it to folder owner with manager field blank.
+R-2041-3 2026-09-22 12:00 Folder owner returned request to coordinator asking for manager.
+R-2041-4 2026-09-22 13:00 Coordinator asked requester for manager.
+R-2041-5 2026-09-23 09:00 Requester supplied manager.
+R-2041-6 2026-09-23 10:00 Coordinator sent updated request to folder owner.
+R-2041-7 2026-09-23 12:00 Folder owner approved.
+R-2041-8 2026-09-24 11:00 Access team granted access and marked work complete for coordinator.
+R-2041-9 2026-09-24 12:00 Coordinator notified requester and closed request.
+
+R-2042 — manager field populated; rejected
+R-2042-1 2026-09-23 09:00 Requester submitted portal request; team, folder and manager recorded.
+R-2042-2 2026-09-23 09:30 Coordinator logged request; 10:00 sent it to folder owner.
+R-2042-3 2026-09-23 15:00 Folder owner rejected request.
+R-2042-4 2026-09-24 09:00 Coordinator notified requester of rejection; 09:15 closed request.
+
+Verified course plan date: 2026-11-04

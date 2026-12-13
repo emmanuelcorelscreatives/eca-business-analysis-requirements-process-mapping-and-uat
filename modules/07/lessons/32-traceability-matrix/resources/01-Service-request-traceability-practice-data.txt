@@ -1,0 +1,35 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 32: Traceability matrix
+Resource: Service-request traceability practice data
+Purpose: Provides the example reference list and matrix entries for reproducing the spreadsheet exercise.
+
+FICTIONAL PRACTICE EXAMPLE
+
+Paste this tab-separated reference list into Google Sheets starting at G1:
+Item ID	Source wording
+O-01	Every service request has a recorded outcome
+O-02	Urgent requests reach duty-manager queue without routine approval queue
+P-01	Capture request
+P-02	Validate required fields
+P-03	Route urgent request
+P-04	Record decision
+R-01	Store submitted request
+R-02	Require category before submission
+R-03	Send urgent request to duty-manager queue
+R-04	Save approved or rejected decision
+R-05	Allow user-selected color theme; candidate
+T-01	Valid submission check
+T-02	Missing category check
+T-03	Urgent routing check
+T-04	Recorded decision check
+
+Paste this tab-separated starting matrix into A1. Empty fields in rows 5 and 6 are intentional:
+Objective ID	Process step ID	Requirement ID	Planned test ID	Link reason
+O-01	P-01	R-01	T-01	Captures submitted request
+O-01	P-02	R-02	T-02	Rejects missing category
+O-02	P-03	R-03	T-03	Checks urgent routing
+O-01	P-04	R-04		Records outcome
+		R-05		Link needs review
+
+Practice: Check the wording behind each ID. Add T-04 to the planned-test cell for R-04 when you can justify the link. Leave R-05's unknown links open until its connection to the change is established.
+
+Verified course plan date: 2026-11-04

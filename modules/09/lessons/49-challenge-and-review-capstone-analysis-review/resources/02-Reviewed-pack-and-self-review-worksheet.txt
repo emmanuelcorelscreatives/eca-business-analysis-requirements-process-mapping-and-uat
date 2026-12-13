@@ -1,0 +1,55 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 49: Challenge and review: Capstone analysis review
+Resource: Reviewed pack and self-review worksheet
+Purpose: Give a worked revision and a reusable check for the learner’s final submission.
+
+WORKED REVISION — SERVICE-REQUEST PACK v1.1
+
+Finding F-01
+Input: SR-204, estimated cost $500, all other required fields present.
+Baseline evidence: R-07 specified below $500 and above $500, but not exactly $500. P-03 copied those branches; T-01 and T-02 did not exercise the boundary.
+Decision: D-01, Mira Patel, Service Operations Owner, 2026-10-14.
+Status: Closed in the written pack after revision and paper recheck.
+
+Revised R-07
+Estimated cost < $500: route directly to the service queue; next status Queued for service.
+Estimated cost >= $500: send for manager approval; next status Pending manager approval; do not enter the service queue before approval.
+Manager approves: next status Queued for service; enter the service queue.
+Manager denies: next status Rejected; do not enter the service queue.
+
+Revised P-03
+Submitted -> check estimated cost.
+< $500 -> Queued for service -> service queue.
+>= $500 -> Pending manager approval -> manager decision.
+Approved -> Queued for service -> service queue.
+Denied -> Rejected.
+
+Tests to add; these are specifications, not recorded execution results
+T-09: Submit a request at $499 with other required fields valid. Expect Queued for service, in service queue, without manager approval.
+T-10: Submit a request at $500 with other required fields valid. Expect Pending manager approval, not in service queue. Record manager approval. Expect Queued for service, then in service queue.
+T-11: Submit a request at $501 with other required fields valid. Expect Pending manager approval, not in service queue.
+Retain T-01 and T-02.
+
+Revised trace
+BR-01 -> R-07 -> P-03 -> T-01, T-02, T-09, T-10, T-11.
+D-01 -> R-07.
+
+Paper recheck
+$499 -> direct service queue; Queued for service.
+$500 -> manager approval; Pending manager approval until decision.
+$501 -> manager approval; Pending manager approval until decision.
+Limitation: No application test execution is recorded by this worksheet.
+
+FINAL SUBMISSION SELF-REVIEW
+[ ] An independent reviewer received the pack without an oral explanation.
+[ ] The changed input and the reviewer’s actual questions or observations are retained.
+[ ] The original rule and affected entries can be identified.
+[ ] The source of the gap is distinguished from missing downstream coverage.
+[ ] The decision record names its authority, date, rationale and affected rule; otherwise the core decision remains open.
+[ ] Rule, process, tests, trace and handover guidance agree on the changed input.
+[ ] Expected test results are distinguished from executed test results.
+[ ] The prior baseline remains available and the reviewed version is identified.
+[ ] Every remaining open issue names an owner and its effect on implementation or testing.
+
+If the core-rule decision remains open, do not label the affected behavior ready for implementation and testing without guesswork.
+
+Verified course plan date: 2026-11-04

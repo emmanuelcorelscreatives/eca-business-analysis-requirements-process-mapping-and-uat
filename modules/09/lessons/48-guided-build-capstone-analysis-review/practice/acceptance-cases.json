@@ -1,0 +1,400 @@
+[
+  {
+    "id": "T1",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "CLOSED",
+      "routed": "yes",
+      "activated": "yes",
+      "audit": "SR-104:approved"
+    },
+    "requirements": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "process": "P1 -> P2 -> P3 -> P4 -> P5 -> P6",
+    "decision": "baseline-1.0"
+  },
+  {
+    "id": "T2",
+    "input": {
+      "request_id": "SR-105",
+      "requester": "Sample Requester B",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-000",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-105",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-105:rejected",
+      "reason": "cost_center"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "baseline-1.0"
+  },
+  {
+    "id": "T3",
+    "input": {
+      "request_id": "SR-105",
+      "requester": "Sample Requester B",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-105",
+      "disposition": "CLOSED",
+      "routed": "yes",
+      "activated": "yes",
+      "audit": "SR-105:approved"
+    },
+    "requirements": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "process": "P1 -> P2 -> P3 -> P4 -> P5 -> P6",
+    "decision": "baseline-1.0"
+  },
+  {
+    "id": "T4",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": false
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "PENDING_APPROVAL",
+      "routed": "yes",
+      "activated": "no",
+      "audit": "SR-104:pending"
+    },
+    "requirements": [
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> P3 -> P4 -> pending",
+    "decision": "baseline-1.0"
+  },
+  {
+    "id": "T5",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "  ",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "requester"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T6",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Mail",
+      "cost_center": "CC-042",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "service"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T7",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "cost_center"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "baseline-1.0"
+  },
+  {
+    "id": "T8",
+    "input": {
+      "request_id": "",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": ":rejected",
+      "reason": "request_id"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T9",
+    "input": {
+      "request_id": "SR-104",
+      "requester": 12,
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "requester"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T10",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": "true"
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "owner_approval"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T11",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": 1
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "owner_approval"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T12",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042",
+      "owner_approval": null
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "owner_approval"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T13",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-042"
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "owner_approval"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T14",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace",
+      "cost_center": "CC-000",
+      "owner_approval": false
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "cost_center"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "baseline-1.0"
+  },
+  {
+    "id": "T15",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Mail",
+      "cost_center": "CC-000",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "service"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  },
+  {
+    "id": "T16",
+    "input": {
+      "request_id": "SR-104",
+      "requester": "Sample Requester A",
+      "service": "Analytics Workspace ",
+      "cost_center": "CC-042",
+      "owner_approval": true
+    },
+    "expected": {
+      "request_id": "SR-104",
+      "disposition": "REJECTED",
+      "routed": "no",
+      "activated": "no",
+      "audit": "SR-104:rejected",
+      "reason": "service"
+    },
+    "requirements": [
+      "R1",
+      "R3",
+      "R4"
+    ],
+    "process": "P2 -> rejection",
+    "decision": "D4"
+  }
+]

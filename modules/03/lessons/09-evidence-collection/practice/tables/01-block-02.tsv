@@ -1,0 +1,19 @@
+Request ID	Event time	Event	Actor	Record ref
+SR-104	2026-10-12 09:05	Received	Requester	R104-1
+SR-104	2026-10-12 09:07	Logged	Service desk	R104-2
+SR-104	2026-10-12 09:11	Complete details checked	Service desk	R104-3
+SR-104	2026-10-12 09:15	Sent to team lead for approval	Service desk	R104-4
+SR-104	2026-10-12 09:30	Approved	Team lead	R104-5
+SR-104	2026-10-12 09:34	Sent to fulfillment	Service desk	R104-6
+SR-104	2026-10-12 10:20	Completion notice recorded	Fulfillment	R104-7
+SR-104	2026-10-12 10:25	Closed	Service desk	R104-8
+SR-105	2026-10-13 11:00	Received	Requester	R105-1
+SR-105	2026-10-13 11:03	Logged	Service desk	R105-2
+SR-105	2026-10-13 11:10	Missing delivery address noted	Service desk	R105-3
+SR-105	2026-10-13 11:14	Sent to team lead for approval	Service desk	R105-4
+SR-105	2026-10-13 11:19	Address requested from requester	Service desk	R105-5
+SR-105	2026-10-13 11:40	Address supplied	Requester	R105-6
+SR-105	2026-10-13 11:52	Approved	Team lead	R105-7
+SR-105	2026-10-13 11:57	Sent to fulfillment	Service desk	R105-8
+SR-105	2026-10-13 12:30	Completed	Fulfillment	R105-9
+SR-105	2026-10-13 12:35	Closed	Service desk	R105-10

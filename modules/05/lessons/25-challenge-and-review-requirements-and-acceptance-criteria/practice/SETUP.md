@@ -1,0 +1,7 @@
+# Catalogue challenge — local worksheet setup
+
+The saved narration calls the example `Requirements_Catalogue_Challenge.xlsx`; the supplied original is a **text workbook**, not a missing executable or a required proprietary download. A spreadsheet is optional for the written exercise. This companion supplies source-exact TSV blocks in `tables/` (tabs derived from the original section labels). Use a blank local spreadsheet; paste each block into A1 of its own sheet. To follow the narration's working `Catalogue` sheet, copy `Catalogue---Before.tsv` to a new sheet named Catalogue, preserving Before; compare it with Catalogue---Corrected after your attempt. Do not open “Before” as if it were an already repaired catalogue.
+
+Copy formulas as formulas only on the numeric monthly table. Set column E rows 2–3 to numeric 90% if your importer stores it as text; D2 is `=C2/B2`, F2 is `=IF(D2>=E2,"Pass","Fail")`, then use row 3's formulas. In locales with semicolon separators, adapt formula punctuation, not the criterion. September: 34/40 = 85%, Fail. October: 37/40 = 92.5%, Pass. At 36/40 = 90% the inclusive threshold passes; an empty eligible population is not evidence of a pass. These are supplied monthly aggregate checks, not a remeasurement of a live service.
+
+Attempt the Independent Challenge before reading the [course worked review](../../../../../practice-support/WORKED-REVIEWS.md#lesson-25). No application implementing these criteria is supplied or needed to repair the document. Spreadsheet import/recalculation in your chosen UI remains a learner check.

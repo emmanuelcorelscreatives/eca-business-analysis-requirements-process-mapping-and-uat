@@ -1,0 +1,30 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 17: Impact assessment
+Resource: Service-request impact assessment worksheet
+Purpose: Recreate the practice comparison and record role, system, and data impacts without assuming open decisions have been made.
+
+PRACTICE SCENARIO — CURRENT PROCESS
+M1 | Requester emails a free-form request description to a shared mailbox.
+M2 | Coordinator checks details and asks for missing information by email when needed.
+M3 | Coordinator emails a manager when spend review is needed.
+M4 | Manager replies by email with an approval or rejection.
+M5 | Coordinator passes requests that can proceed to the fulfillment team.
+M6 | Fulfillment team updates a shared status spreadsheet.
+M7 | Coordinator emails the requester with the outcome.
+
+PROPOSED CHANGE CANDIDATES
+P1 | Related current step: M1 | Requester submits a portal form with a required service category.
+P2 | Related current steps: M3–M4 | Coordinator marks spend review as needed in the portal; the portal routes the request to a manager, who records a decision there.
+P3 | Related current step: M6 | Fulfillment team updates request status in the portal instead of the shared spreadsheet.
+
+BLANK REGISTER HEADINGS
+Change | Current step | Proposed step | Role impact | System impact | Data impact | Check with
+
+WORKED REGISTER
+P1 | M1: requester emails free-form description | Requester submits portal form with required service category | Requester selects category; coordinator reviews form instead of incoming email | Portal form replaces shared-mailbox intake for new requests | Store a structured service category with the request; category choices need agreement | Who agrees the category choices?
+P2 | M3–M4: coordinator emails manager; manager replies by email | Coordinator marks spend review; portal routes to manager; manager records decision | Coordinator records review flag; manager makes and records decision in portal | Portal routing and decision entry replace approval email exchange | Review flag and manager decision linked to the request | Who may mark review required? Who acts if the manager is unavailable?
+P3 | M6: fulfillment updates shared status spreadsheet | Fulfillment updates request status in portal | Fulfillment records progress in portal; coordinator checks status there | Portal replaces spreadsheet for new status updates | Existing status information must be available on the portal request record | How will coordinators find earlier requests that remain in the spreadsheet?
+
+SELF-CHECK
+For each row, point to the current step and the proposed step. Name at least one affected role, one changed system interaction, and one data consequence. Distinguish newly structured information from existing information that moves. Keep M7, the coordinator's outcome email, unchanged unless a separate proposal changes it. Put unresolved decisions in Check with rather than filling them in as facts.
+
+Verified course plan date: 2026-11-04

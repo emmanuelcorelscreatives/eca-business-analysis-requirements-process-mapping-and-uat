@@ -1,0 +1,16 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 46: Readiness
+Resource: Service request readiness worksheet
+Purpose: A reusable six-column record of training, migration, and operational needs, with a completed practice example.
+
+Use one row for each distinct preparation need. Copy these headings into a spreadsheet: Ref | Area | Analysis trigger | Preparation needed | Proposed owner | Check / open question
+
+R-01 | Training | Future flow: intake assigns owner | Practice assigning and correcting a request | Service operations lead | Can an intake agent show both paths?
+R-02 | Training | Exception review by team lead | Walk through approve and return decisions | Team lead | Can a lead explain each outcome?
+R-03 | Migration | Open requests in old queue | Carry ID, requester, status, owner for open requests | Data owner | Compare open-request counts; sample ID, status and owner
+R-04 | Migration | Old and new status lists differ | Agree status mapping; flag any unmapped value | Data owner | Which old statuses have no agreed destination?
+R-05 | Operations | Returned request goes back to intake | Name who checks returned items each day | Service operations lead | Who notices a returned item without an owner?
+R-06 | Operations | Users may report missing or stuck requests | Set support contact and issue routing for requests | Support lead | Where does an agent report a stuck request?
+
+For your own change, replace each example trigger with a detail from your agreed analysis. Treat each owner as proposed until the responsible people confirm it. Leave unresolved questions visible; do not mark a need complete merely because it has been recorded.
+
+Verified course plan date: 2026-11-04

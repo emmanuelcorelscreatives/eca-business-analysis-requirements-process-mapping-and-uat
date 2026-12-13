@@ -1,0 +1,3 @@
+ID	Requirement	Source
+R-01	Employee submits a service request for one equipment item.	S-01; S-02
+R-04	Employee may cancel a Submitted service request before the manager decides; its status becomes Cancelled.	S-03

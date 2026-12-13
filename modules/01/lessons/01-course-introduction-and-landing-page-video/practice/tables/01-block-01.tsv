@@ -1,0 +1,9 @@
+Stage	Guiding question	Main output
+1. Change context	Why change, and who is involved?	Change brief and stakeholder plan
+2. Current-state investigation	What happens today?	Evidence-linked current-state map
+3. Future-state process design	What should happen instead?	Future-state map and rationale
+4. Requirements and acceptance criteria	What must the change achieve?	Prioritized requirements catalogue
+5. Data rules and interfaces	What records and exchanges are valid?	Data rules and interface specification
+6. Traceability and change control	What connects, and what changed?	Traceability matrix and decision record
+7. UAT planning and execution	Does the simulated flow meet agreed needs?	Requirement-linked UAT report
+8. Capstone analysis review	Does the complete pack hold together?	Integrated analysis pack and handover

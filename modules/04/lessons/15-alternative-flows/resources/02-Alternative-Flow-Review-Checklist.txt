@@ -1,0 +1,22 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 15: Alternative flows
+Resource: Alternative Flow Review Checklist
+Purpose: Review a completed process map for explicit and usable alternative routes.
+
+ALTERNATIVE FLOW REVIEW CHECKLIST
+
+For every rejection, escalation, and cancellation route, confirm:
+
+[ ] The route begins at a visible step or decision.
+[ ] The connector states the event or condition that triggers the route.
+[ ] The trigger can be observed without guessing intent.
+[ ] The first response is assigned to a named role.
+[ ] Each handoff reaches a named receiving role and action.
+[ ] A final route reaches a clearly named end state.
+[ ] A continuing route rejoins at one exact process step.
+[ ] The rejoin point does not repeat completed work.
+[ ] Rejection and cancellation use distinct outcome names.
+[ ] Escalation is not shown as a final failure when work can continue.
+[ ] No connector ends in empty space.
+[ ] The complete route can be read from trigger to outcome without relying on color.
+
+Verified course plan date: 2026-11-04

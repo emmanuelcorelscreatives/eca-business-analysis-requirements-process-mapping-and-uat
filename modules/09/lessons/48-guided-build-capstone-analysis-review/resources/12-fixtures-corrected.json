@@ -1,0 +1,14 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 48: Guided build: Capstone analysis review
+Resource: fixtures/corrected.json
+Purpose: Separate corrected version of the negative sample for a repeated check.
+
+{
+  "request_id": "SR-105",
+  "requester": "Sample Requester B",
+  "service": "Analytics Workspace",
+  "cost_center": "CC-042",
+  "owner_approval": true
+}
+
+
+Verified course plan date: 2026-11-04

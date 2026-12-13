@@ -1,0 +1,24 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 37: Challenge and review: Traceability and change control
+Resource: baseline-v1.txt
+Purpose: Agreed reference baseline to compare with the revised draft.
+
+VERSION: 1
+STATUS: Active agreed baseline
+
+OBJECTIVE
+O-02: Handle urgent service requests promptly.
+
+PROCESS
+P-04: Dispatch an urgent request, then notify the supervisor.
+
+REQUIREMENT
+R-07: The request flow must allow an urgent request to be dispatched before supervisor notification.
+
+PLANNED TEST REFERENCE
+T-07: For an urgent request, check that dispatch can occur before supervisor notification and that notification follows dispatch.
+
+TRACE
+O-02 | P-04 | R-07 | T-07
+
+
+Verified course plan date: 2026-11-04

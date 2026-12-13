@@ -1,0 +1,26 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 13: Challenge and review: Current-state investigation
+Resource: Independent returned-request check
+Purpose: Let the student independently repair an omitted return and handoff and check the result against recorded events.
+
+Constructed practice request SR-317; all events occurred on 2026-04-17.
+
+Supplied baseline route, with columns Step | Owner | Action | Next:
+B1 | Requester | Submit request | B2
+B2 | Intake team | Log and send to reviewer | B3
+B3 | Reviewer | Review request | B4
+B4 | Reviewer | Record approval | B5
+B5 | Intake team | Confirm closure | End
+
+Supplied record, with columns Event | Time | Actor | Recorded action:
+F1 | 08:30 | Requester | Submitted SR-317 with an unreadable receipt attachment
+F2 | 08:39 | Intake team | Logged and sent SR-317 to reviewer
+F3 | 09:20 | Reviewer | Returned SR-317 to intake team because receipt could not be read; intake team received return
+F4 | 09:38 | Intake team | Asked requester for a readable receipt
+F5 | 11:08 | Requester | Sent readable receipt to intake team
+F6 | 11:25 | Intake team | Replaced attachment and resent SR-317 to reviewer
+F7 | 12:05 | Reviewer | Recorded approval
+F8 | 12:18 | Intake team | Confirmed closure
+
+Your work: retain the baseline and record; write expected versus observed at the first divergence; make a corrected current-state route with a named owner, next destination, and event reference for each added step; trace SR-317 through that route, including its return to review; calculate return-to-resubmission and submission-to-closure intervals; describe the limit of those two measurements. Self-check: the reviewer returns work to the intake team, not straight to the requester; the intake team both contacts the requester and resends to the reviewer; the revised route has no jump from receipt replacement to approval; the measured intervals are 02:05 and 03:48, each for this request alone.
+
+Verified course plan date: 2026-11-04

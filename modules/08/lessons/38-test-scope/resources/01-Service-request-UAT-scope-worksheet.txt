@@ -1,0 +1,33 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 38: Test scope
+Resource: Service-request UAT scope worksheet
+Purpose: Provide the fictional agreed-baseline excerpt and completed scope selection used in the demonstration, plus headings the student can reuse.
+
+FICTIONAL AGREED BASELINE
+Outcome: A requester receives a clear decision without losing an incomplete request.
+R-01: A requester provides a service category and description when submitting a request.
+R-02: The service desk returns an incomplete request for correction before owner review. The requester can correct and resubmit the same request for desk review.
+R-03: The service desk routes complete requests to a service owner, who approves or rejects them.
+R-04: The requester can see the request's current status and, if it is rejected, the rejection reason.
+R-05: The requester can cancel a request while awaiting the owner's decision; its status becomes cancelled.
+
+COMPLETED UAT SCOPE
+Journey | Baseline links | Why it matters | Business participants | What they judge
+Complete request through approval | R-01, R-03, R-04 | Delivers a decision; wrong routing or an invisible result stalls a valid request | Requester; service desk agent; service owner | Can a complete request reach an owner and return a visible decision?
+Incomplete request, correction, and resubmission | R-01, R-02, R-03 | Protects the return-and-correction handoff from lost work | Requester; service desk agent | Can an incomplete request be corrected and re-enter review without getting lost?
+Owner rejects request | R-03, R-04 | A rejection needs an understandable reason, not only a changed status | Service desk agent; service owner; requester | Can the owner reject a routed request and can the requester see the reason?
+Requester cancels while awaiting decision | R-05, R-04 | Stops unwanted pending work and makes the resulting status visible | Requester; service owner | Can the requester cancel while waiting, with a clear resulting status?
+
+OUTSIDE THIS UAT SCOPE
+Load and resilience | Needs separate technical evidence
+Backup and restore | Needs separate operational evidence
+Exhaustive field-value combinations | Not covered by the representative business journeys
+Unapproved new features | Not in the agreed baseline
+
+REUSABLE BLANK ROW
+Journey: ______
+Baseline links: ______
+Why it matters: ______
+Business participants: ______
+What they judge: ______
+
+Verified course plan date: 2026-11-04

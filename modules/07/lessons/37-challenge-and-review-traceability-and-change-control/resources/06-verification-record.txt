@@ -1,0 +1,20 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 37: Challenge and review: Traceability and change control
+Resource: verification-record.txt
+Purpose: Repeatable document checks and an explicitly pending independent resolution.
+
+VERIFICATION RECORD: VR-12
+SUBJECT: baseline-v2.1-candidate.txt
+
+DOCUMENT CHECK 1: baseline-v1.txt and baseline-v2-draft.txt are retained in the exercise set. Match observed in supplied files.
+DOCUMENT CHECK 2: P-04, R-07, and T-07 in the candidate describe dispatch before supervisor notification. Match observed in supplied files.
+DOCUMENT CHECK 3: Candidate trace row is O-02 | P-04 | R-07 | T-07. Match observed in supplied files.
+DOCUMENT CHECK 4: decision-record.txt matches change-card.txt on proposal, authority, and deferral. Match observed in supplied files.
+
+INDEPENDENT REVIEW OWNER: Second analyst
+INDEPENDENT REVIEW TASK: Repeat the version comparison; read the trace from T-07 back to O-02; compare the decision record with card SC-12; record any mismatch and the resulting correction.
+INDEPENDENT REVIEW OUTCOME: Pending
+CANDIDATE APPROVAL: Pending; baseline-v1.txt remains active.
+TEST EXECUTION RESULT: Not recorded in this document review.
+
+
+Verified course plan date: 2026-11-04

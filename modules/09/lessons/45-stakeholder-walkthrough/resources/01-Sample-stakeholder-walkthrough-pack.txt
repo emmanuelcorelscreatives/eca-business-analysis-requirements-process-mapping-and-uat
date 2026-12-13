@@ -1,0 +1,29 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 45: Stakeholder walkthrough
+Resource: Sample stakeholder walkthrough pack
+Purpose: Provide the fictional evidence and decision statuses used in the walkthrough, with space to prepare an equivalent presentation.
+
+FICTIONAL PRACTICE CASE — SERVICE REQUESTS
+
+Sample brief: Reduce avoidable handoffs caused by requests reaching assignment before missing information is identified. Follow the requester, reviewer, and assignment-team journeys.
+
+Sample record SR-104: A request with no description was assigned and subsequently returned to the requester for that missing information. This single practice record illustrates rework; it is not a rate or a measured benefit.
+
+Sample approved decisions:
+A-01 — Service owner approved a completeness check before a request enters the normal assignment queue. Description and contact details must be present; otherwise the reviewer returns the request with the missing details identified so the requester can correct and resubmit it. Basis: sample brief and SR-104.
+A-02 — Service owner approved sending complete ordinary requests to the normal assignment queue and confirming receipt to the requester. Basis: sample process baseline.
+
+Open decisions:
+D-01 — Who may authorize urgent escalation when the service owner is unavailable? Decision authority: service owner or formally designated authority. Input needed: operations lead’s account of existing practice. Show any urgent bypass as proposed until decided.
+D-02 — Must an assigned team member receive a notice when a queued request is cancelled? Decision authority: service owner. Input needed: assignment team’s account of work that could continue without notice. Show the notification branch as proposed until decided.
+
+Walkthrough preparation: State the change aim in one sentence. Trace the ordinary path, the incomplete-request return and resubmission, the proposed urgent path, and the proposed cancellation path. At each changed step, identify its supporting record or decision. Read each open question aloud with its decision authority. After discussion, record a confirmed decision in the register and update the affected diagram together; otherwise retain the open status.
+
+For your own pack:
+Change aim: __________
+Example record and what it shows: __________
+Agreed path and approval reference: __________
+Alternative path and approval reference, if any: __________
+Open question, affected process step, and decision authority: __________
+Stakeholder correction or input to check: __________
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,68 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 44: Pack coherence
+Resource: Service Request Practice Pack
+Purpose: Illustrative starting rows for the Google Sheets demonstration. Each named section is a separate tab; the starting inconsistencies are intentional.
+
+Create a spreadsheet named Service Request Practice Pack. Put each tab-separated block below into the tab named immediately above it, beginning at A1. These are practice records, not results from a live service or application.
+
+Sources
+ID	Date	Record	Decision or observation	Authority
+S-01	2026-10-14	Approved change brief	One service request covers one equipment item; an employee submits it; the Service Manager decides; work ends at the decision; no post-decision cancellation is in scope.	Service Manager
+S-02	2026-10-16	Terminology decision	Use service request for the proposed process; equipment ticket is a retired proposed-process label; current mailbox records call the item a ticket.	Service Manager
+S-03	2026-10-18	Reviewed cancellation rule	Cancellation is permitted only when status is Submitted; it sets status to Cancelled; Approved and Rejected requests cannot be cancelled.	Service Manager
+S-04	2026-10-20	Practice UAT observation	For T-04, starting status Approved: cancellation blocked; status remained Approved.	Practice tester
+S-05	2026-10-12	Sample current records	Mailbox entry says Ticket logged in mailbox; accompanying procedure describes manager decision.	Current-state evidence
+
+Brief
+Field	Statement
+Name	Equipment service request
+Outcome	Track an employee request for one equipment item from submission through Service Manager decision.
+Scope	Employee may cancel a Submitted request before the manager decides.
+Outside scope	Fulfilment and post-decision cancellation.
+Source	S-01; S-03
+
+Current
+Step	Observed wording	Evidence	Explanation
+1	Ticket logged in mailbox	S-05	Legacy ticket = current-state service request
+2	Manager replies approved or rejected	S-05	Current-state decision
+
+Future
+Step	Proposed step	Role	Basis
+1	Create equipment ticket	Employee	S-01; S-02
+2	Manager decides	Service Manager	S-01
+3	Cancel after approval	Employee	S-03
+
+Catalogue
+ID	Requirement	Source
+R-01	Employee submits a service request for one equipment item.	S-01; S-02
+R-04	Employee may cancel a Submitted service request before the manager decides; its status becomes Cancelled.	S-03
+
+Data
+Field or rule	Definition	Source
+request_id	Service request identifier	S-02
+status	Submitted | Approved | Rejected | Cancelled	S-03
+C-01	Cancel permitted only when status is Submitted; Approved and Rejected cannot cancel; successful cancellation sets status to Cancelled.	S-03
+
+Trace
+Requirement	Process action	Process description	Test
+R-01	Submit	Create equipment ticket	T-01
+R-04	Cancel before decision	Cancel after approval	T-04
+
+UAT
+Test	Journey	Starting status	Expected outcome	Observed outcome	Assessment	Requirement
+T-04	Cancel equipment ticket after approval	Approved	Cancelled	Blocked; remains Approved	Fail - product defect	R-04
+
+Revisions
+Version	Date	Affected cells	Earlier wording	Revised wording	Basis and status
+v1.2 - practice starting pack	2026-10-21	All tabs	Initial practice entries	No corrections yet	Practice starting point
+
+Demonstration corrections to enter, without overwriting the original source rows or the observed UAT outcome:
+Future!B2: Create equipment ticket -> Create service request.
+Trace!C2: Create equipment ticket -> Create service request.
+UAT!B2: Cancel equipment ticket after approval -> Try to cancel service request after approval.
+Future!B4: Cancel after approval -> Cancel while Submitted.
+Trace!C3: Cancel after approval -> Cancel while Submitted.
+UAT!D2: Cancelled -> Blocked; remains Approved.
+UAT!F2: Fail - product defect -> Not scored; corrected case pending rerun.
+Add a Revisions entry identified as v1.3 - proposed, dated 2026-10-22. List the affected cells, both wordings, terminology source S-02, rule sources S-01 and S-03, retained observation S-04, and T-04 pending rerun. The proposed revision is not a new approval or a new test result.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,25 @@
+Business Analysis: Requirements, Process Mapping and UAT — Lesson 28: Interface mapping
+Resource: Interface Map Review Checklist
+Purpose: Check an interface map for coverage, clarity, consistent naming, and usable failure responses.
+
+INTERFACE MAP REVIEW CHECKLIST
+
+[ ] Every relevant arrow crossing a participant or system boundary has an interface reference.
+[ ] Each trigger names an observable event rather than a broad activity.
+[ ] The source produces the exchanged information.
+[ ] The target receives and processes the exchanged information.
+[ ] Required inputs use the exact agreed field names.
+[ ] Display-only content is not listed as transmitted input.
+[ ] Each success response has a recognizable result code or state.
+[ ] Returned values are listed explicitly.
+[ ] Acknowledgement is not confused with end-to-end completion.
+[ ] Each expected failure has a distinct response code or condition.
+[ ] Employee-facing error messages explain a safe corrective action when one exists.
+[ ] Temporary failures have an appropriate retry or recovery action.
+[ ] Recovery reflects whether the main record was created before the failure.
+[ ] Existing values are retained when the employee can correct an input.
+[ ] The map distinguishes not found, invalid input, and unavailable-service outcomes.
+[ ] Interface states remain consistent with the process flow.
+[ ] The completed rows can be traced from submission through downstream handoffs and later retrieval.
+
+Verified course plan date: 2026-11-04
