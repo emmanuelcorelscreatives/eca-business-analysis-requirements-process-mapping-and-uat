@@ -32,8 +32,8 @@ All tables contain literal source fields; no observed results were populated. Le
 | 30 | [Dictionary.tsv](../modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Dictionary.tsv) | Field / Meaning / Type / Allowed value / Source / Required; 8 rows, max 6 columns |
 | 30 | [Interface.tsv](../modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Interface.tsv) | Step / Input / Success output / Failure response / Audience; 5 rows, max 5 columns |
 | 30 | [Rules.tsv](../modules/06/lessons/30-guided-build-data-rules-and-interfaces/practice/tables/Rules.tsv) | Rule / Condition / Expected behavior; 8 rows, max 3 columns |
-| 32 | [01-block-01.tsv](../modules/07/lessons/32-traceability-matrix/practice/tables/01-block-01.tsv) | Item ID / Source wording; 16 rows, max 2 columns |
-| 32 | [01-block-02.tsv](../modules/07/lessons/32-traceability-matrix/practice/tables/01-block-02.tsv) | Objective ID / Process step ID / Requirement ID / Planned test ID / Link reason; 6 rows, max 5 columns |
+| 32 | [01-block-01.tsv](../modules/07/lessons/32-traceability-matrix/practice/tables/01-block-01.tsv) | Item ID / Source wording; 16 rows, max 2 columns; paste at **G1** on the matrix sheet |
+| 32 | [01-block-02.tsv](../modules/07/lessons/32-traceability-matrix/practice/tables/01-block-02.tsv) | Objective ID / Process step ID / Requirement ID / Planned test ID / Link reason; 6 rows, max 5 columns; paste at **A1** on the same sheet |
 | 35 | [01-block-01.tsv](../modules/07/lessons/35-versioning/practice/tables/01-block-01.tsv) | ID / Statement / Artifact version; 2 rows, max 3 columns |
 | 35 | [01-block-02.tsv](../modules/07/lessons/35-versioning/practice/tables/01-block-02.tsv) | ID / Step / Artifact version; 2 rows, max 3 columns |
 | 35 | [01-block-03.tsv](../modules/07/lessons/35-versioning/practice/tables/01-block-03.tsv) | Decision ID / Status / Authority / Decision date / Wording or decision / Reason / Record reference; 3 rows, max 7 columns |
